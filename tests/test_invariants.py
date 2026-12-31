@@ -118,3 +118,67 @@ def test_inv_08_center_zero_shifts_values_only():
     for line in range(16):
         lowered = [{**c, "cell_value": c["cell_value"] - 1} for c in series(line, 1, 16)]
         assert series(line, 1, 16, center=0) == lowered
+
+
+LAYOUTS = ("clockwise_from_left", "counterclockwise_from_right")
+
+
+def even(operation, layout=LAYOUTS[0], base=0, step=1, **numbers):
+    inputs = {"module": "spiral_square", "operation": operation, **numbers,
+              "input_ports": {"calendrical": None}}
+    request = {"boundary_params": {"chart_layout": layout, "price_base": base, "price_step": step},
+               "inputs": inputs, "lineage_profile": "even_square_center_4"}
+    return calculate(request).output["result"]
+
+
+def even_cells(layout, **prices):
+    return [even("locate_cell", layout, cell_value=v, **prices) for v in range(1, 785)]
+
+
+def test_inv_15_even_every_place_once():
+    side = [n for n in range(-14, 15) if n]
+    for layout in LAYOUTS:
+        assert sorted(place(c) for c in even_cells(layout)) == [(x, y) for x in side for y in side]
+
+
+def test_inv_16_even_neighbors():
+    def gap(a, b):
+        return abs(a - b) - (a * b < 0)  # there is no coordinate 0
+
+    for layout in LAYOUTS:
+        cells = even_cells(layout)
+        for a, b in zip(cells, cells[1:]):
+            gaps = gap(a["grid_x"], b["grid_x"]), gap(a["grid_y"], b["grid_y"])
+            if a["ring"] == b["ring"]:
+                assert sorted(gaps) == [0, 1]
+            else:
+                assert gaps == (1, 1) and a["grid_y"] < 0 < b["grid_y"]
+
+
+def test_inv_17_even_ring_size_and_close():
+    for layout in LAYOUTS:
+        counts = Counter(c["ring"] for c in even_cells(layout))
+        assert counts == {k: 8 * k - 4 for k in range(1, 15)}
+        for k in range(1, 15):
+            assert even("locate_cell", layout, cell_value=(2 * k) ** 2)["ring"] == k
+
+
+def test_inv_18_even_corners():
+    for layout in LAYOUTS:
+        on_line = {(c["ring"], c["ray_index"], c["spiral_index"])
+                   for c in even_cells(layout) if c["ray_index"] is not None}
+        listed = {(c["ring"], line, c["cell_value"]) for line in range(16)
+                  for c in even("ray_series", layout, ray_index=line, ring_from=1, ring_to=14)["cells"]}
+        assert on_line == listed
+        assert {(k, line) for k, line, _ in listed} == {(k, j) for k in range(1, 15) for j in (2, 6, 10, 14)}
+
+
+def test_inv_19_even_layout_flips_only_grid_x():
+    for a, b in zip(even_cells(LAYOUTS[0]), even_cells(LAYOUTS[1])):
+        assert b == {**a, "grid_x": -a["grid_x"]}
+
+
+def test_inv_20_even_price_step():
+    for layout in LAYOUTS:
+        prices = [c["price"] for c in even_cells(layout, base=1500, step=25)]
+        assert prices == [1500 + 25 * v for v in range(1, 785)]

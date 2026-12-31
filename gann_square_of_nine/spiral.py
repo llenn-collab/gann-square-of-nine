@@ -1,12 +1,15 @@
-"""spiral_square, odd square: CK-1 to CK-6, SP-1, SP-2."""
+"""spiral_square: odd square CK-1 to CK-6, even square CK-9 to CK-15, SP-1, SP-2."""
 
+from collections.abc import Callable
 from math import isqrt
 
-from .contract import MAX_WHOLE, WITS, Call, Module, Operation, Rejected, Steps, one_of
+from .contract import MAX_WHOLE, WITS, Call, Module, Operation, Rejected, Steps, one_of, whole_from
 from .tables import ray
 
 _CHART = WITS + "chart p. 402"
 _SERIES = WITS + "text p. 391; chart p. 402"
+_PLATES = WITS + "plates pp. 415 to 417"
+_CORNERS = (2, 6, 10, 14)  # CK-14a: the only lines through even-square cell centers
 
 
 def _zero_index(ring: int) -> int:
@@ -118,10 +121,118 @@ def _ray_series(call: Call, steps: Steps) -> dict:
     return {**ray(line), "cells": cells}
 
 
+def _skip(a: int) -> int:
+    return a if a < 0 else a + 1  # CK-12: grid coordinates are never 0
+
+
+def _even_grid(k: int, s: int) -> tuple[str, str, int, int]:
+    """CK-12a to e: clause, formula, grid_x, grid_y."""
+    if s <= k - 1:
+        return "CK-12a", "grid_x = -k; grid_y = s + 1", -k, s + 1
+    if s <= 3 * k - 2:
+        return "CK-12b", "grid_x = skip(s - 2k + 1); grid_y = k", _skip(s - 2 * k + 1), k
+    if s <= 5 * k - 3:
+        return "CK-12c", "grid_x = k; grid_y = -skip(s - 4k + 2)", k, -_skip(s - 4 * k + 2)
+    if s <= 7 * k - 4:
+        return "CK-12d", "grid_x = -skip(s - 6k + 3); grid_y = -k", -_skip(s - 6 * k + 3), -k
+    return "CK-12e", "grid_x = -k; grid_y = s - 8k + 4", -k, s - 8 * k + 4
+
+
+def _price(call: Call, value: int) -> int:
+    return call.params["price_base"] + call.params["price_step"] * value  # CK-15
+
+
+def _price_step(call: Call, steps: Steps, value: int) -> int:
+    price = _price(call, value)
+    steps.add(
+        "CK-15", "price = price_base + price_step * cell_value", _PLATES,
+        {"cell_value": value, "price_base": call.params["price_base"],
+         "price_step": call.params["price_step"]}, {"price": price},
+    )
+    return price
+
+
+def _locate_even(call: Call, steps: Steps) -> dict:
+    value, layout = call.numbers["cell_value"], call.params["chart_layout"]
+    if not 1 <= value <= MAX_WHOLE or _price(call, value) > MAX_WHOLE:
+        raise Rejected("E_VALUE_RANGE")
+    steps.add("CK-9", "spiral_index = cell_value", _PLATES, {"cell_value": value}, {"spiral_index": value})
+    root = isqrt(value - 1)
+    ring, remainder = divmod(root + 2, 2)
+    length = 8 * ring - 4
+    steps.add(
+        "CK-10", "ring = (isqrt(spiral_index - 1) + 2) div 2", _PLATES,
+        {"spiral_index": value}, {"ring": ring, "ring_length": length},
+        intermediates={"square_root_floor": root}, remainders={"ring": remainder},
+    )
+    step = value - (2 * ring - 2) ** 2 - 1
+    steps.add(
+        "CK-11", "ring_step = spiral_index - (2 * ring - 2)^2 - 1", _PLATES,
+        {"spiral_index": value, "ring": ring}, {"ring_step": step},
+    )
+    rule, formula, x, y = _even_grid(ring, step)
+    steps.add(rule, formula, _PLATES, {"ring": ring, "ring_step": step}, {"grid_x": x, "grid_y": y})
+    if layout == "clockwise_from_left":
+        rule, formula, locus, turned = "CK-12f", "grid_x = grid_x", "plate p. 415", x
+    else:
+        rule, formula, locus, turned = "CK-12g", "grid_x = -grid_x", "plates pp. 416 and 417", -x
+    steps.add(rule, formula, WITS + locus, {"grid_x": x, "chart_layout": layout}, {"grid_x": turned})
+    quotient, left = divmod(4 * step + 2, 2 * ring - 1)
+    line = None if left else quotient
+    steps.add(
+        "CK-13b" if left else "CK-13a", "(4 * ring_step + 2) / (2 * ring - 1)", _PLATES,
+        {"ring": ring, "ring_step": step}, ray(line), table_ref="rays", remainders={"ray_index": left},
+    )
+    price = _price_step(call, steps, value)
+    return {
+        "spiral_index": value, "ring": ring, "ring_length": length, "ring_step": step,
+        "grid_x": turned, "grid_y": y, **ray(line), "price": price,
+    }
+
+
+def _corner_value(line: int, ring: int) -> int:
+    return (2 * ring - 2) ** 2 + 1 + (line * (2 * ring - 1) - 2) // 4  # CK-14a
+
+
+def _even_series(call: Call, steps: Steps) -> dict:
+    line, first, last = _checked_rings(call.numbers)
+    listed = line in _CORNERS
+    # Cells and prices rise with the ring, so ring_to bounds them all, and the loop.
+    if last > MAX_WHOLE or (listed and max(_corner_value(line, last), _price(call, _corner_value(line, last))) > MAX_WHOLE):
+        raise Rejected("E_VALUE_RANGE")
+    steps.add("SP-2", "row for ray_index", _PLATES, {"ray_index": line}, ray(line), table_ref="rays")
+    cells = []
+    if not listed:
+        steps.add(
+            "CK-14b", "no cell on any ring", WITS + "plate p. 417",
+            {"ray_index": line, "ring_from": first, "ring_to": last}, {"cells": []},
+        )
+    else:
+        for ring in range(first, last + 1):
+            value = _corner_value(line, ring)
+            steps.add(
+                "CK-14a", "cell_value = (2 * ring - 2)^2 + 1 + (ray_index * (2 * ring - 1) - 2) div 4",
+                WITS + "plate p. 417", {"ray_index": line, "ring": ring}, {"ring": ring, "cell_value": value},
+            )
+            cells.append({"ring": ring, "cell_value": value, "price": _price_step(call, steps, value)})
+    return {**ray(line), "cells": cells}
+
+
+def _by_profile(odd, even) -> Callable[[Call, Steps], dict]:
+    return lambda call, steps: (odd if call.profile == "odd_square_center_1" else even)(call, steps)
+
+
 SPIRAL = Module(
-    profiles={"odd_square_center_1": {"center_value": one_of(0, 1)}},
+    profiles={
+        "odd_square_center_1": {"center_value": one_of(0, 1)},
+        "even_square_center_4": {
+            "chart_layout": one_of("clockwise_from_left", "counterclockwise_from_right"),
+            "price_base": whole_from(0),
+            "price_step": whole_from(1),
+        },
+    },
     operations={
-        "locate_cell": Operation(("cell_value",), _locate_cell),
-        "ray_series": Operation(("ray_index", "ring_from", "ring_to"), _ray_series),
+        "locate_cell": Operation(("cell_value",), _by_profile(_locate_cell, _locate_even)),
+        "ray_series": Operation(("ray_index", "ring_from", "ring_to"), _by_profile(_ray_series, _even_series)),
     },
 )

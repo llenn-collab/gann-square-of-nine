@@ -107,3 +107,36 @@ def test_changing_a_result_does_not_reach_later_ones():
     series = calculate(spiral("ray_series", ray_index=14, ring_from=1, ring_to=1))
     series.output["result"]["cells"][0]["cell_value"] = 0
     assert series.trace["steps"][1]["output"]["cell_value"] == 9
+
+
+def even(operation, params=None, **numbers):
+    request = spiral(operation, **numbers)
+    request["lineage_profile"] = "even_square_center_4"
+    request["boundary_params"] = {"chart_layout": "clockwise_from_left", "price_base": 0,
+                                  "price_step": 1, **(params or {})}
+    return request
+
+
+def test_highest_even_cell():
+    result = calculate(even("locate_cell", cell_value=9007199254740991)).output["result"]
+    assert (result["ring"], result["ring_step"]) == (47453133, 308303294)
+    assert (result["grid_x"], result["grid_y"]) == (-23584500, -47453133)
+
+
+def test_even_line_without_cells_is_quick():
+    assert calculate(even("ray_series", ray_index=0, ring_from=1, ring_to=10**15)).output["result"]["cells"] == []
+    output = calculate(even("ray_series", ray_index=0, ring_from=1, ring_to=10**18)).output
+    assert output == {"error_code": "E_VALUE_RANGE"}
+
+
+def test_even_series_stops_at_the_limit():
+    output = calculate(even("ray_series", ray_index=2, ring_from=1, ring_to=10**9)).output
+    assert output == {"error_code": "E_VALUE_RANGE"}
+
+
+@pytest.mark.parametrize(
+    "change", [{"price_step": True}, {"price_base": -1}, {"price_base": 9007199254740992}, {"price_step": 0.5}]
+)
+def test_even_params(change):
+    output = calculate(even("locate_cell", change, cell_value=1)).output
+    assert output == {"error_code": "E_PARAMS_INVALID"}
