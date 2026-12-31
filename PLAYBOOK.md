@@ -16,6 +16,7 @@ This is the routing page. Read only the slice you need.
 | Why a choice was made | `adr/` |
 | Sources and what was read | `sources/registry.yaml` |
 | Names | `glossary.yaml` |
+| The reference engine | `gann_square_of_nine/`, reasons in `adr/0010-reference-engine.md` |
 | The rules for running this work | `templates/UNIVERSAL_MASTER_PROMPT.md` |
 
 ## How to test an engine
@@ -26,4 +27,4 @@ This is the routing page. Read only the slice you need.
 
 `branches` names the rule branches a vector covers. `CS-3none` means that no line passes through the cell.
 
-No code is kept in this repository. Scripts used during a run are thrown away.
+The reference engine is in `gann_square_of_nine/`. Test it with `uv run pytest`. Scripts used during a specification run are thrown away.
