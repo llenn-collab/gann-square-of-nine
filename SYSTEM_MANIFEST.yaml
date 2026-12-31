@@ -1,0 +1,63 @@
+# Filled in Run 1. The project owner left every value open, so each one is a choice
+# made from the sources. Reasons are in adr/ (the ADR number is given beside each choice).
+manifest_version: "1.0"
+system_id: "gann-square-of-nine"
+system_name: "W. D. Gann's Square of Nine"
+primary_language: "en"
+
+scope:                                    # ADR-0003
+  included_modules:
+    - "spiral_square"                     # the 33 x 33 spiral that starts at 1 in the center (course p. 402)
+    - "column_square"                     # the 9 x 9 column squares and the 19 x 19 Square of the Circle (pp. 403-405)
+    - "season_ring"                       # the calendar dates and hours Gann wrote round the spiral (pp. 402, 436)
+  excluded:
+    - "master_twelve_chart"
+    - "hexagon_chart"
+    - "master_360_degree_circle_chart"
+    - "permanent_name_and_exchange_charts"
+    - "square_root_price_levels"          # modern rule, no primary source found so far; see DECISION-001
+    - "trading_signals_and_forecasts"
+    - "prose_interpretation"
+    - "ui"
+    - "production_runtime_code"
+
+metamodel:
+  primitive_units: "positive whole numbers, one per cell"
+  placements: "ring, ring step and grid position on the spiral; square, column and row on the column squares"
+  cycle_engines: "one trip round a ring (8 x ring cells); one filled square (81 or 361 cells)"
+  computed_indices: "ring number, ring step, square number"
+  relational_flags: "the 16 angle lines of the spiral; diagonals and middle lines of the column squares"
+
+active_ports:
+  astronomical: false                     # Gann's dates are printed as calendar dates; no ephemeris is needed to read them
+  calendrical: true                       # used by season_ring only; other modules pin it as null
+  cast: false
+
+boundary_toggles:                         # first value is the default; ADR-0002 and ADR-0004
+  - "center_value: 1 | 0"                 # spiral_square
+  - "column_side: 9 | 19"                 # column_square
+  - "season_start: march_21_chart | march_20_text"   # season_ring, not yet specified (GAP-003)
+
+quantization_policy:                      # ADR-0005
+  angular_unit: "deg, as an exact fraction {num, den}"
+  rounding_mode: "n/a"
+  max_epsilon_boundary: "n/a"
+
+canon_candidates:
+  - "W. D. Gann, Master Charts (lesson, signed, undated, editor dates it c. early 1931), with its chart plates"
+  - "W. D. Gann, Time and Price Resistance Levels (signed, 26 January 1955)"
+  - "W. D. Gann, Master Commodities Course (not yet read, GAP-005)"
+max_lineage_profiles: 2
+
+ocr_confusion_watchlist:
+  - "digits in the hand-lettered charts: 1/7, 3/8, 5/6, 6/8, 0/6, 4/9"
+  - "fractions: 22 1/2 read as 221/2, 67 1/2 read as 671/2"
+
+test_span:
+  modern_range: "cells 1 to 1089 (the printed extent of the base chart)"
+  historical_bridge_needed: false         # no era or pre-1582 date is used by an included module
+
+serialization:
+  canonical_scheme: "RFC8785-JCS"
+  chart_id_formula: "sha256(JCS({boundary_params, inputs, lineage_profile}))"
+  chart_id_format: "sha256:<64-lowercase-hex>"

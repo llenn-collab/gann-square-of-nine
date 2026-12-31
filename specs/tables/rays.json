@@ -1,0 +1,229 @@
+{
+  "table_id": "rays",
+  "rows": [
+    {
+      "ray_index": 0,
+      "angle": {
+        "num": 0,
+        "den": 1
+      },
+      "ray_class": "cardinal",
+      "compass": "E",
+      "outer_cell": 977,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 1,
+      "angle": {
+        "num": 45,
+        "den": 2
+      },
+      "ray_class": "intermediate",
+      "compass": null,
+      "outer_cell": 985,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 2,
+      "angle": {
+        "num": 45,
+        "den": 1
+      },
+      "ray_class": "diagonal",
+      "compass": "NE",
+      "outer_cell": 993,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 3,
+      "angle": {
+        "num": 135,
+        "den": 2
+      },
+      "ray_class": "intermediate",
+      "compass": null,
+      "outer_cell": 1001,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 4,
+      "angle": {
+        "num": 90,
+        "den": 1
+      },
+      "ray_class": "cardinal",
+      "compass": "N",
+      "outer_cell": 1009,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 5,
+      "angle": {
+        "num": 225,
+        "den": 2
+      },
+      "ray_class": "intermediate",
+      "compass": null,
+      "outer_cell": 1017,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 6,
+      "angle": {
+        "num": 135,
+        "den": 1
+      },
+      "ray_class": "diagonal",
+      "compass": "NW",
+      "outer_cell": 1025,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 7,
+      "angle": {
+        "num": 315,
+        "den": 2
+      },
+      "ray_class": "intermediate",
+      "compass": null,
+      "outer_cell": 1033,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 8,
+      "angle": {
+        "num": 180,
+        "den": 1
+      },
+      "ray_class": "cardinal",
+      "compass": "W",
+      "outer_cell": 1041,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 9,
+      "angle": {
+        "num": 405,
+        "den": 2
+      },
+      "ray_class": "intermediate",
+      "compass": null,
+      "outer_cell": 1049,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 10,
+      "angle": {
+        "num": 225,
+        "den": 1
+      },
+      "ray_class": "diagonal",
+      "compass": "SW",
+      "outer_cell": 1057,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 11,
+      "angle": {
+        "num": 495,
+        "den": 2
+      },
+      "ray_class": "intermediate",
+      "compass": null,
+      "outer_cell": 1065,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 12,
+      "angle": {
+        "num": 270,
+        "den": 1
+      },
+      "ray_class": "cardinal",
+      "compass": "S",
+      "outer_cell": 1073,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 13,
+      "angle": {
+        "num": 585,
+        "den": 2
+      },
+      "ray_class": "intermediate",
+      "compass": null,
+      "outer_cell": 1081,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 14,
+      "angle": {
+        "num": 315,
+        "den": 1
+      },
+      "ray_class": "diagonal",
+      "compass": "SE",
+      "outer_cell": 1089,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 15,
+      "angle": {
+        "num": 675,
+        "den": 2
+      },
+      "ray_class": "intermediate",
+      "compass": null,
+      "outer_cell": 969,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+# Closed symbol table. Every schema property, table key, enum value and error code must appear here as an id.
+# Terms are English in the source, so no transliteration is needed; "source_term" is Gann's own wording, or null for an engineering term.
+glossary_version: "1.0"
+unicode_form: NFC
+terms:
+  - {id: spiral_square, source_term: "Square of Nine", meaning: "the spiral chart that starts in the center"}
+  - {id: column_square, source_term: "Square of Nine; Six Squares of Nine; Square of the Circle", meaning: "the square filled upward by columns"}
+  - {id: season_ring, source_term: "Natural Seasonal Time Periods", meaning: "dates and hours written round the spiral"}
+  - {id: odd_square_center_1, source_term: null, meaning: "profile with one cell in the center"}
+  - {id: even_square_center_4, source_term: "Even Squares", meaning: "profile with a 2 x 2 center"}
+  - {id: center_value, source_term: "\"1\" at the center; \"0\"", meaning: "number written in the center cell"}
+  - {id: column_side, source_term: "19 columns", meaning: "cells along one side of a column square"}
+  - {id: cell_value, source_term: "number", meaning: "number written in a cell"}
+  - {id: spiral_index, source_term: null, meaning: "count of cells from the center, which is 1"}
+  - {id: zero_index, source_term: null, meaning: "spiral index of the cell on the 0 degree line of a ring"}
+  - {id: ring, source_term: null, meaning: "square band round the center; the center is 0"}
+  - {id: ring_length, source_term: null, meaning: "number of cells in a ring"}
+  - {id: ring_step, source_term: null, meaning: "steps clockwise from the zero cell of the ring"}
+  - {id: grid_x, source_term: null, meaning: "cells right of the center"}
+  - {id: grid_y, source_term: null, meaning: "cells above the center"}
+  - {id: rays, source_term: "angles", meaning: "table of the 16 drawn lines"}
+  - {id: ray_index, source_term: null, meaning: "number of a line, 0 to 15, clockwise from the left"}
+  - {id: ray_class, source_term: null, meaning: "kind of line"}
+  - {id: cardinal, source_term: "angle of 90 or 180 degrees", meaning: "lines at 0, 90, 180 and 270"}
+  - {id: diagonal, source_term: "45 degree angle", meaning: "lines at 45, 135, 225 and 315"}
+  - {id: intermediate, source_term: "22 1/2", meaning: "the eight lines halfway between those"}
+  - {id: angle, source_term: "angle", meaning: "label printed on the line, in degrees"}
+  - {id: num, source_term: null, meaning: "top of an exact fraction"}
+  - {id: den, source_term: null, meaning: "bottom of an exact fraction"}
+  - {id: compass, source_term: "N, E, S, W", meaning: "letter printed at the line; East is on the left of this chart"}
+  - {id: outer_cell, source_term: null, meaning: "cell where the line leaves the printed chart"}
+  - {id: cells, source_term: null, meaning: "cells on a line"}
+  - {id: ring_from, source_term: null, meaning: "first ring asked for"}
+  - {id: ring_to, source_term: null, meaning: "last ring asked for"}
+  - {id: square_number, source_term: "First Square, Second Square", meaning: "which column square, from 1"}
+  - {id: column, source_term: "column", meaning: "column from the left, from 1"}
+  - {id: row, source_term: null, meaning: "row from the bottom, from 1"}
+  - {id: first_value, source_term: null, meaning: "first number in a square"}
+  - {id: last_value, source_term: "completed at", meaning: "last number in a square"}
+  - {id: column_lines, source_term: null, meaning: "table of lines on a column square"}
+  - {id: line_id, source_term: null, meaning: "name of a line on a column square"}
+  - {id: line_ids, source_term: null, meaning: "lines that pass through a cell"}
+  - {id: diagonal_up, source_term: "angles from the four corners", meaning: "bottom left to top right"}
+  - {id: diagonal_down, source_term: "angles from the four corners", meaning: "top left to bottom right"}
+  - {id: middle_row, source_term: "East, West", meaning: "row 10 of the 19 square"}
+  - {id: middle_column, source_term: "North and South", meaning: "column 10 of the 19 square"}
+  - {id: module, source_term: null, meaning: "which chart is asked for"}
+  - {id: operation, source_term: null, meaning: "what is asked of it"}
+  - {id: locate_cell, source_term: null, meaning: "operation: find the place of a number"}
+  - {id: ray_series, source_term: null, meaning: "operation: list the cells on a line"}
+  - {id: square_bounds, source_term: null, meaning: "operation: first and last number of a square"}
+  - {id: result, source_term: null, meaning: "the answer inside ChartState"}
+  - {id: inputs, source_term: null, meaning: "what the caller gave"}
+  - {id: input_ports, source_term: null, meaning: "pinned outside data"}
+  - {id: calendrical, source_term: null, meaning: "the calendar port"}
+  - {id: boundary_params, source_term: null, meaning: "chosen toggle values"}
+  - {id: lineage_profile, source_term: null, meaning: "chosen version of the chart"}
+  - {id: chart_id, source_term: null, meaning: "hash that names a chart"}
+  - {id: steps, source_term: null, meaning: "working, in order"}
+  - {id: step_id, source_term: null, meaning: "step number"}
+  - {id: rule_ref, source_term: null, meaning: "clause used"}
+  - {id: table_ref, source_term: null, meaning: "table used"}
+  - {id: provenance_ref, source_term: null, meaning: "source used"}
+  - {id: formula, source_term: null, meaning: "formula used"}
+  - {id: intermediates, source_term: null, meaning: "values on the way"}
+  - {id: square_root_floor, source_term: null, meaning: "whole part of a square root"}
+  - {id: remainders, source_term: null, meaning: "what divisions leave over"}
+  - {id: output, source_term: null, meaning: "what a step gives"}
+  - {id: table_id, source_term: null, meaning: "table name"}
+  - {id: rows, source_term: null, meaning: "table rows"}
+  - {id: note, source_term: null, meaning: "comment, never used in a rule"}
+  - {id: source_id, source_term: null, meaning: "key in sources/registry.yaml"}
+  - {id: locus, source_term: null, meaning: "page or plate"}
+  - {id: evidence_tier, source_term: null, meaning: "1 is highest"}
+  - {id: confidence, source_term: null, meaning: "how well a row is supported"}
+  - {id: VERIFIED_PRIMARY, source_term: null, meaning: "read at the primary source"}
+  - {id: PROVISIONAL, source_term: null, meaning: "not settled"}
+  - {id: season_dates, source_term: null, meaning: "table of dates and hours, not yet used"}
+  - {id: chart_month_day, source_term: null, meaning: "date printed on the chart"}
+  - {id: chart_month, source_term: null, meaning: "month printed on the chart"}
+  - {id: chart_hour, source_term: null, meaning: "hour printed on the chart, 24-hour clock"}
+  - {id: text_month_day, source_term: null, meaning: "date given in the 1955 text"}
+  - {id: error_code, source_term: null, meaning: "the only output when an input check fails"}
+  - {id: E_PROFILE_UNSPECIFIED, source_term: null, meaning: "profile not specified yet"}
+  - {id: E_NOT_INTEGER, source_term: null, meaning: "number is not whole"}
+  - {id: E_VALUE_RANGE, source_term: null, meaning: "number outside the chart"}
+  - {id: E_RING_RANGE, source_term: null, meaning: "ring range is not valid"}
+  - {id: E_RAY_RANGE, source_term: null, meaning: "no such line"}

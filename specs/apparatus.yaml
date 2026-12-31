@@ -1,0 +1,43 @@
+apparatus_version: "1.0"
+entries:
+  - id: AP-001
+    subject: "value of the center cell"
+    base_witness: "p. 391: begin at 1 in the center; the square comes out at 361"
+    variant_witness: "p. 391, same passage: leave the first space blank or make it 0 and it comes out at 360"
+    rule_impact: "every cell value drops by 1; positions do not move"
+    selected_profile: "center_value 1 is the default; 0 is a toggle"
+
+  - id: AP-002
+    subject: "one center cell or four"
+    base_witness: "p. 391 and chart p. 402: one cell in the center, odd squares on the 315 degree line"
+    variant_witness: "plates pp. 415, 416, 417: 1 to 4 fill a 2 x 2 center; ring lengths 4, 12, 20 and so on"
+    rule_impact: "different cells on every angle"
+    selected_profile: "odd_square_center_1 is the default; even_square_center_4 is the alternate"
+
+  - id: AP-003
+    subject: "moving a full turn: next cell on the line, or square root plus 2"
+    base_witness: "p. 391: on the same line 7 is followed by 21, then 43"
+    variant_witness: "modern calculators, for example ORACLE-GANNLAB: (square root of 7, plus 2) squared = 21.58"
+    rule_impact: "agrees exactly on the 315 degree line only; on the other cross and diagonal lines it is off by up to one whole cell near the center (4 gives 16, the chart has 15) and by less farther out"
+    selected_profile: "base witness; the square-root rule is excluded (ADR-0003, DECISION-001)"
+
+  - id: AP-004
+    subject: "start of the season ring"
+    base_witness: "chart p. 402: March 21 at 0 degrees"
+    variant_witness: "text p. 436 (1955): March 20"
+    rule_impact: "the date at 0 degrees; six other eighth-of-a-year dates agree, and the September day on the chart could not be read"
+    selected_profile: "open (GAP-003)"
+
+  - id: AP-005
+    subject: "arithmetic slip on the eggs plate, p. 417"
+    base_witness: "cells 1 to 180 follow 1500 + 25 per cell, so cell 180 is 6000"
+    variant_witness: "cell 181 is written 6125 where the same step gives 6025; the extra 100 is carried through cell 200 (6600)"
+    rule_impact: "none in Run 1; matters if price scaling is specified (GAP-002)"
+    selected_profile: "not applicable yet"
+
+  - id: AP-006
+    subject: "two charts called Square of Nine"
+    base_witness: "text p. 391 and chart p. 402: a spiral"
+    variant_witness: "plate p. 403, titled Square of Nine: a 9 x 9 square filled by columns"
+    rule_impact: "the same number has two unrelated places"
+    selected_profile: "separate modules, spiral_square and column_square (ADR-0003)"

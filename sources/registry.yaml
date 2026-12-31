@@ -1,0 +1,60 @@
+registry_version: "1.0"
+sources:
+  - source_id: GANN-MSMC-WITS
+    title: "The W.D. Gann Master Stock Market Course (Wheels in the Sky compilation)"
+    author: "W. D. Gann"
+    url: "https://investmenttheory.org/uploads/3/4/8/2/34825752/wdgannbook.pdf"
+    evidence_tier: 1
+    role: base_witness
+    access: "read as page images in a browser on 2026-12-31; direct download was blocked in the working environment"
+    sha256: null
+    printed_page_offset: "PDF page = printed page + 3"
+    pages_read: ["389-423", "436-439"]
+    pages_not_read: "all others, so no claim is made about them"
+    loci:
+      - {locus: "pp. 390-391, Square of Nine", used_by: [spiral_square, column_square]}
+      - {locus: "p. 391, Six Squares of Nine", used_by: [spiral_square, column_square]}
+      - {locus: "p. 392, Square of the Circle", used_by: [column_square]}
+      - {locus: "p. 402, chart plate, 33 x 33 spiral", used_by: [spiral_square, season_ring]}
+      - {locus: "pp. 403-405, chart plates", used_by: [column_square]}
+      - {locus: "pp. 415-417, even square plates", used_by: [even_square_center_4]}
+      - {locus: "p. 436, Natural Seasonal Time Periods, dated 1955-01-26", used_by: [season_ring]}
+    rights: "may be under copyright; cited by page, short quotations only, no scans committed"
+
+  - source_id: OEIS
+    title: "On-Line Encyclopedia of Integer Sequences: A054552, A033951, A054567"
+    url: "https://oeis.org/A054552"
+    evidence_tier: 4
+    role: reference_oracle
+    note: "number spiral with 1 in the center; not a Gann source. Used only to cross-check three angle lines."
+
+  - source_id: ORACLE-GANNLAB
+    title: "dumidusa/gannlab, src/gannlab/square9.py"
+    url: "https://github.com/dumidusa/gannlab"
+    commit: "8285a3f92cd773b346687e5f5590bde94f9d77cf"
+    license: "MIT"
+    evidence_tier: 4
+    role: reference_oracle
+    note: "implements only the square-root price rule; cites no Gann text in that file. Used for AP-003."
+
+  - source_id: ORACLE-GANNSQ9
+    title: "samartha-siddhartha/Gann-Square-9, gansquare.py"
+    url: "https://github.com/samartha-siddhartha/gann-square-9"
+    commit: "a1e3f4d54e2e7ea474c2f1dfe07b8079e6ba1e51"
+    evidence_tier: 4
+    role: rejected_oracle
+    note: "cannot run: it imports a module that is not in the repository"
+
+  - source_id: GVT-2002
+    title: "Global View Technology help page, Square of Nine and Hexagon Chart"
+    url: "http://gann.su/book/eng/(1931)%20Usage%20of%20Gann%20SQ9%20&%20Hexagon%20Chart.pdf"
+    evidence_tier: 3
+    role: commentary
+    note: "read through an automated extract only. Its file name says 1931, but only the Hexagon part is Gann's January 1931 text; the Square of Nine part is unsigned modern help text. Not used for any rule."
+
+  - source_id: GANN-MCC
+    title: "W. D. Gann Master Commodities Course"
+    evidence_tier: 1
+    role: candidate_witness
+    status: NOT_READ
+    note: "two public copies did not load on 2026-12-31. Would be a second primary witness (GAP-005)."

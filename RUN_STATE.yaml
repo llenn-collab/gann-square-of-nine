@@ -1,0 +1,34 @@
+run_state_version: "1.0"
+status: ACTIVE
+last_run_id: "RUN-001"
+last_run_date: "2026-12-31"
+active_blocker: null
+active_deviation_memo: null
+locked_baselines:
+  spiral_square: {source_id: GANN-MSMC-WITS, adr: "0001"}
+  column_square: {source_id: GANN-MSMC-WITS, adr: "0001"}
+  season_ring: {source_id: GANN-MSMC-WITS, adr: "0001"}
+lineage_profiles:
+  default: odd_square_center_1
+  alternate: even_square_center_4
+waived_tolerances: []
+min_primary_vectors:              # proposed in Run 1, ADR-0004
+  spiral_square: 8
+  column_square: 6
+  season_ring: 8
+retry_counts: {}
+metrics:
+  vectors_total: 61
+  vectors_passing: 61
+  primary_vectors: {spiral_square: 30, column_square: 17, season_ring: 0}
+  expected_origin_counts: {primary_text: 137, hand_derivation: 123, oracle: 0}
+  invariants_passing: "11 of 11"
+  specified_rule_branches_covered: "24 of 24"
+  lookup_rows_covered: "22 of 22 normative rows; 16 season_dates rows are PROVISIONAL and not covered"
+  output_affecting_provisional: 16
+  output_affecting_blocked_external: 0
+exit_gate:
+  passed: false
+  failing_conditions: [1, 2, 3, 5, 6]
+  reason: "season_ring and the even_square_center_4 profile are not specified; GAP-007 is open"
+next_clusters: ["GAP-003", "GAP-002"]
