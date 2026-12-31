@@ -19,7 +19,7 @@ scope:                                    # ADR-0003
     - "trading_signals_and_forecasts"
     - "prose_interpretation"
     - "ui"
-    - "production_runtime_code"
+    - "production_runtime_code"           # for specification runs; the reference engine is separate, ADR-0010
 
 metamodel:
   primitive_units: "positive whole numbers, one per cell"

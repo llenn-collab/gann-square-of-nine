@@ -1,8 +1,12 @@
 """The invariants of tests/invariants.yaml, checked through calculate alone."""
 
+import re
 from collections import Counter
+from pathlib import Path
 
 from gann_square_of_nine import calculate
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def column(side, operation, **numbers):
@@ -182,3 +186,9 @@ def test_inv_20_even_price_step():
     for layout in LAYOUTS:
         prices = [c["price"] for c in even_cells(layout, base=1500, step=25)]
         assert prices == [1500 + 25 * v for v in range(1, 785)]
+
+
+def test_every_invariant_has_a_test():
+    listed = set(re.findall(r"id: INV-(\d+)", (ROOT / "tests/invariants.yaml").read_text(encoding="utf-8")))
+    tests = "".join(path.read_text(encoding="utf-8") for path in (ROOT / "tests").glob("test_*.py"))
+    assert listed == set(re.findall(r"^def test_inv_(\d+)_", tests, re.M))
