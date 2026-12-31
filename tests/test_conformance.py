@@ -55,3 +55,8 @@ def test_vector(vector):
 def test_chart_id_of_every_vector():
     for vector in VECTORS:
         assert chart_id(request_of(vector)) == vector["chart_id"], vector["vector_id"]
+
+
+def test_worked_trace():
+    vector = next(v for v in VECTORS if v["vector_id"] == "SPIRAL-022")
+    assert calculate(request_of(vector)).trace == json.loads(_read("tests/trace_example.json"))["trace"]

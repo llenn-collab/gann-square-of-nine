@@ -6,9 +6,11 @@ from typing import NamedTuple
 
 from .column import COLUMN
 from .contract import Call, MalformedRequest, Rejected, Steps
+from .spiral import SPIRAL
 from .season import SEASON
 
 MODULES = {
+    "spiral_square": SPIRAL,
     "column_square": COLUMN,
     "season_ring": SEASON,
 }

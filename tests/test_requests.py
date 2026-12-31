@@ -74,3 +74,36 @@ def _without(request, *path):
 def test_malformed_requests_raise(request_):
     with pytest.raises(MalformedRequest):
         calculate(request_)
+
+
+def spiral(operation, **numbers):
+    inputs = {"module": "spiral_square", "operation": operation, **numbers,
+              "input_ports": {"calendrical": None}}
+    return {"boundary_params": {"center_value": 1}, "inputs": inputs,
+            "lineage_profile": "odd_square_center_1"}
+
+
+def test_highest_cell():
+    result = calculate(spiral("locate_cell", cell_value=9007199254740991)).output["result"]
+    assert (result["ring"], result["ring_step"]) == (47453133, 71037633)
+    assert (result["grid_x"], result["grid_y"]) == (-23868633, 47453133)
+
+
+def test_series_stops_at_the_limit():
+    def series(a, b, line=14):
+        return calculate(spiral("ray_series", ray_index=line, ring_from=a, ring_to=b)).output
+
+    assert series(47453132, 47453132)["result"]["cells"] == [{"ring": 47453132, "cell_value": 9007199136250225}]
+    assert series(1, 47453133) == {"error_code": "E_VALUE_RANGE"}
+    assert series(1, 10**18) == {"error_code": "E_VALUE_RANGE"}
+    assert series(10**12 + 1, 10**12 + 1, line=1)["result"]["cells"] == []  # no cell listed, so no limit is passed
+    assert series(10**18 + 1, 10**18 + 1, line=1) == {"error_code": "E_VALUE_RANGE"}
+
+
+def test_changing_a_result_does_not_reach_later_ones():
+    first = calculate(spiral("locate_cell", cell_value=7))
+    first.output["result"]["angle"]["num"] = 0
+    assert calculate(spiral("locate_cell", cell_value=7)).output["result"]["angle"] == {"num": 225, "den": 1}
+    series = calculate(spiral("ray_series", ray_index=14, ring_from=1, ring_to=1))
+    series.output["result"]["cells"][0]["cell_value"] = 0
+    assert series.trace["steps"][1]["output"]["cell_value"] == 9
