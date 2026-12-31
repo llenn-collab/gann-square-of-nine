@@ -1,0 +1,407 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "chart_state.schema.json",
+  "title": "ChartState",
+  "description": "Read model only. It holds results, never working or explanations. Covers the modules specified so far.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "chart_id",
+    "lineage_profile",
+    "boundary_params",
+    "module",
+    "operation",
+    "result"
+  ],
+  "properties": {
+    "chart_id": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "lineage_profile": {
+      "enum": [
+        "odd_square_center_1",
+        "even_square_center_4"
+      ]
+    },
+    "boundary_params": {
+      "type": "object"
+    },
+    "module": {
+      "enum": [
+        "spiral_square",
+        "column_square"
+      ]
+    },
+    "operation": {
+      "enum": [
+        "locate_cell",
+        "ray_series",
+        "square_bounds"
+      ]
+    },
+    "result": {
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "spiral_square"
+          },
+          "operation": {
+            "const": "locate_cell"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "spiral_index",
+              "ring",
+              "ring_length",
+              "ring_step",
+              "grid_x",
+              "grid_y",
+              "ray_index",
+              "ray_class",
+              "angle"
+            ],
+            "properties": {
+              "spiral_index": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "ring": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "ring_length": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 8
+              },
+              "ring_step": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "grid_x": {
+                "type": "integer"
+              },
+              "grid_y": {
+                "type": "integer"
+              },
+              "ray_index": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 15
+              },
+              "ray_class": {
+                "enum": [
+                  "cardinal",
+                  "diagonal",
+                  "intermediate",
+                  null
+                ]
+              },
+              "angle": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "num",
+                  "den"
+                ],
+                "properties": {
+                  "num": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "den": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          },
+          "boundary_params": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "center_value"
+            ],
+            "properties": {
+              "center_value": {
+                "enum": [
+                  0,
+                  1
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "spiral_square"
+          },
+          "operation": {
+            "const": "ray_series"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "ray_index",
+              "ray_class",
+              "angle",
+              "cells"
+            ],
+            "properties": {
+              "ray_index": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+              },
+              "ray_class": {
+                "enum": [
+                  "cardinal",
+                  "diagonal",
+                  "intermediate",
+                  null
+                ]
+              },
+              "angle": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "num",
+                  "den"
+                ],
+                "properties": {
+                  "num": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "den": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              },
+              "cells": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "ring",
+                    "cell_value"
+                  ],
+                  "properties": {
+                    "ring": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "cell_value": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "boundary_params": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "center_value"
+            ],
+            "properties": {
+              "center_value": {
+                "enum": [
+                  0,
+                  1
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "column_square"
+          },
+          "operation": {
+            "const": "locate_cell"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "square_number",
+              "column",
+              "row",
+              "line_ids"
+            ],
+            "properties": {
+              "square_number": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "column": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 19
+              },
+              "row": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 19
+              },
+              "line_ids": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "diagonal_up",
+                    "diagonal_down",
+                    "middle_row",
+                    "middle_column"
+                  ]
+                }
+              }
+            }
+          },
+          "boundary_params": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "column_side"
+            ],
+            "properties": {
+              "column_side": {
+                "enum": [
+                  9,
+                  19
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "column_square"
+          },
+          "operation": {
+            "const": "square_bounds"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "square_number",
+              "first_value",
+              "last_value"
+            ],
+            "properties": {
+              "square_number": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "first_value": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "last_value": {
+                "type": "integer",
+                "minimum": 81
+              }
+            }
+          },
+          "boundary_params": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "column_side"
+            ],
+            "properties": {
+              "column_side": {
+                "enum": [
+                  9,
+                  19
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "module": {
+            "const": "spiral_square"
+          },
+          "operation": {
+            "const": "square_bounds"
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "module": {
+            "const": "column_square"
+          },
+          "operation": {
+            "const": "ray_series"
+          }
+        }
+      }
+    }
+  ]
+}

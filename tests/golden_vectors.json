@@ -1,0 +1,3475 @@
+{
+ "fixture_version": "1.0",
+ "system_id": "gann-square-of-nine",
+ "note": "Every expected value names where it came from. chart_id is the hash defined in CK-8.",
+ "vectors": [
+  {
+   "vector_id": "SPIRAL-001",
+   "description": "The 45 degree list that starts 7, 21, 43",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 10,
+    "ring_from": 1,
+    "ring_to": 9,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:408c5bdda2ffe565352d8795824237c6c85e6ef12dd438cb270bc9adc33c4737",
+   "branches": [
+    "CK-6a"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 10,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 10"
+    },
+    "angle": {
+     "value": {
+      "num": 225,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 1,
+       "cell_value": 7
+      },
+      {
+       "ring": 2,
+       "cell_value": 21
+      },
+      {
+       "ring": 3,
+       "cell_value": 43
+      },
+      {
+       "ring": 4,
+       "cell_value": 73
+      },
+      {
+       "ring": 5,
+       "cell_value": 111
+      },
+      {
+       "ring": 6,
+       "cell_value": 157
+      },
+      {
+       "ring": 7,
+       "cell_value": 211
+      },
+      {
+       "ring": 8,
+       "cell_value": 273
+      },
+      {
+       "ring": 9,
+       "cell_value": 343
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391, Square of Nine"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-002",
+   "description": "The other 45 degree list, 3, 13, 31",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 2,
+    "ring_from": 1,
+    "ring_to": 9,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:45e386434504b5fcdd5cd3cda8e607d5133d0d6b72949ac2f194959e1d5d820f",
+   "branches": [
+    "CK-6a"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 2,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 2"
+    },
+    "angle": {
+     "value": {
+      "num": 45,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 1,
+       "cell_value": 3
+      },
+      {
+       "ring": 2,
+       "cell_value": 13
+      },
+      {
+       "ring": 3,
+       "cell_value": 31
+      },
+      {
+       "ring": 4,
+       "cell_value": 57
+      },
+      {
+       "ring": 5,
+       "cell_value": 91
+      },
+      {
+       "ring": 6,
+       "cell_value": 133
+      },
+      {
+       "ring": 7,
+       "cell_value": 183
+      },
+      {
+       "ring": 8,
+       "cell_value": 241
+      },
+      {
+       "ring": 9,
+       "cell_value": 307
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391, Square of Nine"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-003",
+   "description": "The list 8, 23, 46",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 12,
+    "ring_from": 1,
+    "ring_to": 9,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:523cfaa04e83ced6431e899ac9cce6cd565fbe24dd598b14265e91550629f5b6",
+   "branches": [
+    "CK-6a"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 12,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 12"
+    },
+    "angle": {
+     "value": {
+      "num": 270,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 1,
+       "cell_value": 8
+      },
+      {
+       "ring": 2,
+       "cell_value": 23
+      },
+      {
+       "ring": 3,
+       "cell_value": 46
+      },
+      {
+       "ring": 4,
+       "cell_value": 77
+      },
+      {
+       "ring": 5,
+       "cell_value": 116
+      },
+      {
+       "ring": 6,
+       "cell_value": 163
+      },
+      {
+       "ring": 7,
+       "cell_value": 218
+      },
+      {
+       "ring": 8,
+       "cell_value": 281
+      },
+      {
+       "ring": 9,
+       "cell_value": 352
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391, Square of Nine"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-004",
+   "description": "The list 4, 15, 34",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 4,
+    "ring_from": 1,
+    "ring_to": 9,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:d1eca724e9b8ed752bd82114bc770290bbd2169a1aa4ada66d740612f1fa5ab5",
+   "branches": [
+    "CK-6a"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 4,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 4"
+    },
+    "angle": {
+     "value": {
+      "num": 90,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 1,
+       "cell_value": 4
+      },
+      {
+       "ring": 2,
+       "cell_value": 15
+      },
+      {
+       "ring": 3,
+       "cell_value": 34
+      },
+      {
+       "ring": 4,
+       "cell_value": 61
+      },
+      {
+       "ring": 5,
+       "cell_value": 96
+      },
+      {
+       "ring": 6,
+       "cell_value": 139
+      },
+      {
+       "ring": 7,
+       "cell_value": 190
+      },
+      {
+       "ring": 8,
+       "cell_value": 249
+      },
+      {
+       "ring": 9,
+       "cell_value": 316
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391, Square of Nine"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-005",
+   "description": "The zero line",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 0,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:b2231c5f6a8032203b021efa1549e6bbaa0647f433f46d1406b742db2eb0fbfa",
+   "branches": [
+    "CK-6a"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 0,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 0"
+    },
+    "angle": {
+     "value": {
+      "num": 0,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 1,
+       "cell_value": 2
+      },
+      {
+       "ring": 2,
+       "cell_value": 11
+      },
+      {
+       "ring": 3,
+       "cell_value": 28
+      },
+      {
+       "ring": 4,
+       "cell_value": 53
+      },
+      {
+       "ring": 5,
+       "cell_value": 86
+      },
+      {
+       "ring": 6,
+       "cell_value": 127
+      },
+      {
+       "ring": 7,
+       "cell_value": 176
+      },
+      {
+       "ring": 8,
+       "cell_value": 233
+      },
+      {
+       "ring": 9,
+       "cell_value": 298
+      },
+      {
+       "ring": 10,
+       "cell_value": 371
+      },
+      {
+       "ring": 11,
+       "cell_value": 452
+      },
+      {
+       "ring": 12,
+       "cell_value": 541
+      },
+      {
+       "ring": 13,
+       "cell_value": 638
+      },
+      {
+       "ring": 14,
+       "cell_value": 743
+      },
+      {
+       "ring": 15,
+       "cell_value": 856
+      },
+      {
+       "ring": 16,
+       "cell_value": 977
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-006",
+   "description": "The 135 degree line",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 6,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:666c70df7ea93e469746bcfc190f2491ad932e2e34c479484dc783045b169c52",
+   "branches": [
+    "CK-6a"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 6,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 6"
+    },
+    "angle": {
+     "value": {
+      "num": 135,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 1,
+       "cell_value": 5
+      },
+      {
+       "ring": 2,
+       "cell_value": 17
+      },
+      {
+       "ring": 3,
+       "cell_value": 37
+      },
+      {
+       "ring": 4,
+       "cell_value": 65
+      },
+      {
+       "ring": 5,
+       "cell_value": 101
+      },
+      {
+       "ring": 6,
+       "cell_value": 145
+      },
+      {
+       "ring": 7,
+       "cell_value": 197
+      },
+      {
+       "ring": 8,
+       "cell_value": 257
+      },
+      {
+       "ring": 9,
+       "cell_value": 325
+      },
+      {
+       "ring": 10,
+       "cell_value": 401
+      },
+      {
+       "ring": 11,
+       "cell_value": 485
+      },
+      {
+       "ring": 12,
+       "cell_value": 577
+      },
+      {
+       "ring": 13,
+       "cell_value": 677
+      },
+      {
+       "ring": 14,
+       "cell_value": 785
+      },
+      {
+       "ring": 15,
+       "cell_value": 901
+      },
+      {
+       "ring": 16,
+       "cell_value": 1025
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-007",
+   "description": "The 180 degree line",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 8,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:69894804712ac49604e2f38fb0d9cdb185031c7ed0ccd4287dd61a53c1befd96",
+   "branches": [
+    "CK-6a"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 8,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 8"
+    },
+    "angle": {
+     "value": {
+      "num": 180,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 1,
+       "cell_value": 6
+      },
+      {
+       "ring": 2,
+       "cell_value": 19
+      },
+      {
+       "ring": 3,
+       "cell_value": 40
+      },
+      {
+       "ring": 4,
+       "cell_value": 69
+      },
+      {
+       "ring": 5,
+       "cell_value": 106
+      },
+      {
+       "ring": 6,
+       "cell_value": 151
+      },
+      {
+       "ring": 7,
+       "cell_value": 204
+      },
+      {
+       "ring": 8,
+       "cell_value": 265
+      },
+      {
+       "ring": 9,
+       "cell_value": 334
+      },
+      {
+       "ring": 10,
+       "cell_value": 411
+      },
+      {
+       "ring": 11,
+       "cell_value": 496
+      },
+      {
+       "ring": 12,
+       "cell_value": 589
+      },
+      {
+       "ring": 13,
+       "cell_value": 690
+      },
+      {
+       "ring": 14,
+       "cell_value": 799
+      },
+      {
+       "ring": 15,
+       "cell_value": 916
+      },
+      {
+       "ring": 16,
+       "cell_value": 1041
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-008",
+   "description": "The 315 degree line, the odd squares",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 14,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:5084e63302c24e2afc728e955d70801048bc6f360c9d6cf15843408af2c13f39",
+   "branches": [
+    "CK-6a"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 14,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 14"
+    },
+    "angle": {
+     "value": {
+      "num": 315,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 1,
+       "cell_value": 9
+      },
+      {
+       "ring": 2,
+       "cell_value": 25
+      },
+      {
+       "ring": 3,
+       "cell_value": 49
+      },
+      {
+       "ring": 4,
+       "cell_value": 81
+      },
+      {
+       "ring": 5,
+       "cell_value": 121
+      },
+      {
+       "ring": 6,
+       "cell_value": 169
+      },
+      {
+       "ring": 7,
+       "cell_value": 225
+      },
+      {
+       "ring": 8,
+       "cell_value": 289
+      },
+      {
+       "ring": 9,
+       "cell_value": 361
+      },
+      {
+       "ring": 10,
+       "cell_value": 441
+      },
+      {
+       "ring": 11,
+       "cell_value": 529
+      },
+      {
+       "ring": 12,
+       "cell_value": 625
+      },
+      {
+       "ring": 13,
+       "cell_value": 729
+      },
+      {
+       "ring": 14,
+       "cell_value": 841
+      },
+      {
+       "ring": 15,
+       "cell_value": 961
+      },
+      {
+       "ring": 16,
+       "cell_value": 1089
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-009",
+   "description": "The 22.5 degree line; odd rings have no cell on it",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 1,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:6d3318a5addfb643450c0024b05448856459f8524b5cd7c96a679bb172292ddf",
+   "branches": [
+    "CK-6a",
+    "CK-6b"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 1,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 1"
+    },
+    "angle": {
+     "value": {
+      "num": 45,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 2,
+       "cell_value": 12
+      },
+      {
+       "ring": 4,
+       "cell_value": 55
+      },
+      {
+       "ring": 6,
+       "cell_value": 130
+      },
+      {
+       "ring": 8,
+       "cell_value": 237
+      },
+      {
+       "ring": 10,
+       "cell_value": 376
+      },
+      {
+       "ring": 12,
+       "cell_value": 547
+      },
+      {
+       "ring": 14,
+       "cell_value": 750
+      },
+      {
+       "ring": 16,
+       "cell_value": 985
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge; on odd rings the line passes between two cells"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-010",
+   "description": "The 67.5 degree line; odd rings have no cell on it",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 3,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:96ba29d2cf48e65320714c02669b1d4629554344fbde1d82b71b4cceff7a985e",
+   "branches": [
+    "CK-6a",
+    "CK-6b"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 3,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 3"
+    },
+    "angle": {
+     "value": {
+      "num": 135,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 2,
+       "cell_value": 14
+      },
+      {
+       "ring": 4,
+       "cell_value": 59
+      },
+      {
+       "ring": 6,
+       "cell_value": 136
+      },
+      {
+       "ring": 8,
+       "cell_value": 245
+      },
+      {
+       "ring": 10,
+       "cell_value": 386
+      },
+      {
+       "ring": 12,
+       "cell_value": 559
+      },
+      {
+       "ring": 14,
+       "cell_value": 764
+      },
+      {
+       "ring": 16,
+       "cell_value": 1001
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge; on odd rings the line passes between two cells"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-011",
+   "description": "The 112.5 degree line; odd rings have no cell on it",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 5,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:7a4c5eb0dfa904eb47eee7d9245b970fa913fcdfc8ec902f83f94809056aaf51",
+   "branches": [
+    "CK-6a",
+    "CK-6b"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 5,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 5"
+    },
+    "angle": {
+     "value": {
+      "num": 225,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 2,
+       "cell_value": 16
+      },
+      {
+       "ring": 4,
+       "cell_value": 63
+      },
+      {
+       "ring": 6,
+       "cell_value": 142
+      },
+      {
+       "ring": 8,
+       "cell_value": 253
+      },
+      {
+       "ring": 10,
+       "cell_value": 396
+      },
+      {
+       "ring": 12,
+       "cell_value": 571
+      },
+      {
+       "ring": 14,
+       "cell_value": 778
+      },
+      {
+       "ring": 16,
+       "cell_value": 1017
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge; on odd rings the line passes between two cells"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-012",
+   "description": "The 157.5 degree line; odd rings have no cell on it",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 7,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:fdb7c9908c71a256b90595ff091d2cbd34aebf77df1fd8ef4d8d60cbc9a249de",
+   "branches": [
+    "CK-6a",
+    "CK-6b"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 7,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 7"
+    },
+    "angle": {
+     "value": {
+      "num": 315,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 2,
+       "cell_value": 18
+      },
+      {
+       "ring": 4,
+       "cell_value": 67
+      },
+      {
+       "ring": 6,
+       "cell_value": 148
+      },
+      {
+       "ring": 8,
+       "cell_value": 261
+      },
+      {
+       "ring": 10,
+       "cell_value": 406
+      },
+      {
+       "ring": 12,
+       "cell_value": 583
+      },
+      {
+       "ring": 14,
+       "cell_value": 792
+      },
+      {
+       "ring": 16,
+       "cell_value": 1033
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge; on odd rings the line passes between two cells"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-013",
+   "description": "The 202.5 degree line; odd rings have no cell on it",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 9,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:d1e34c41cca6c67320980961af61af1274586dc4db24da73f3282a3fa610fbef",
+   "branches": [
+    "CK-6a",
+    "CK-6b"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 9,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 9"
+    },
+    "angle": {
+     "value": {
+      "num": 405,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 2,
+       "cell_value": 20
+      },
+      {
+       "ring": 4,
+       "cell_value": 71
+      },
+      {
+       "ring": 6,
+       "cell_value": 154
+      },
+      {
+       "ring": 8,
+       "cell_value": 269
+      },
+      {
+       "ring": 10,
+       "cell_value": 416
+      },
+      {
+       "ring": 12,
+       "cell_value": 595
+      },
+      {
+       "ring": 14,
+       "cell_value": 806
+      },
+      {
+       "ring": 16,
+       "cell_value": 1049
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge; on odd rings the line passes between two cells"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-014",
+   "description": "The 247.5 degree line; odd rings have no cell on it",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 11,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:3c24a7fdd0b5420665b746ade2df103248693a39c8ed725f047bee8c326dd698",
+   "branches": [
+    "CK-6a",
+    "CK-6b"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 11,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 11"
+    },
+    "angle": {
+     "value": {
+      "num": 495,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 2,
+       "cell_value": 22
+      },
+      {
+       "ring": 4,
+       "cell_value": 75
+      },
+      {
+       "ring": 6,
+       "cell_value": 160
+      },
+      {
+       "ring": 8,
+       "cell_value": 277
+      },
+      {
+       "ring": 10,
+       "cell_value": 426
+      },
+      {
+       "ring": 12,
+       "cell_value": 607
+      },
+      {
+       "ring": 14,
+       "cell_value": 820
+      },
+      {
+       "ring": 16,
+       "cell_value": 1065
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge; on odd rings the line passes between two cells"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-015",
+   "description": "The 292.5 degree line; odd rings have no cell on it",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 13,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:9fc73435e66c7e6a1ee78d66774506fccc5833db76b63829f2c02a5c3233b623",
+   "branches": [
+    "CK-6a",
+    "CK-6b"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 13,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 13"
+    },
+    "angle": {
+     "value": {
+      "num": 585,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 2,
+       "cell_value": 24
+      },
+      {
+       "ring": 4,
+       "cell_value": 79
+      },
+      {
+       "ring": 6,
+       "cell_value": 166
+      },
+      {
+       "ring": 8,
+       "cell_value": 285
+      },
+      {
+       "ring": 10,
+       "cell_value": 436
+      },
+      {
+       "ring": 12,
+       "cell_value": 619
+      },
+      {
+       "ring": 14,
+       "cell_value": 834
+      },
+      {
+       "ring": 16,
+       "cell_value": 1081
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge; on odd rings the line passes between two cells"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-016",
+   "description": "The 337.5 degree line; odd rings have no cell on it",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 15,
+    "ring_from": 1,
+    "ring_to": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:93f08c509ff3c93ed2f14282ad91ee1ff7eec2787b2e78c29e692c9cd1ba7231",
+   "branches": [
+    "CK-6a",
+    "CK-6b"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 15,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 15"
+    },
+    "angle": {
+     "value": {
+      "num": 675,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 2,
+       "cell_value": 10
+      },
+      {
+       "ring": 4,
+       "cell_value": 51
+      },
+      {
+       "ring": 6,
+       "cell_value": 124
+      },
+      {
+       "ring": 8,
+       "cell_value": 229
+      },
+      {
+       "ring": 10,
+       "cell_value": 366
+      },
+      {
+       "ring": 12,
+       "cell_value": 535
+      },
+      {
+       "ring": 14,
+       "cell_value": 736
+      },
+      {
+       "ring": 16,
+       "cell_value": 969
+      }
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, cells read along the line from the center to the edge; on odd rings the line passes between two cells"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-017",
+   "description": "The center",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 1,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:5dddb08802af3a2ca7878a5e0fecedc75d69acfd18fb75dac80e7cbd54075f78",
+   "branches": [
+    "CK-4a",
+    "CK-5c"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391, Square of Nine: \"Beginning with '1' at the center\""
+    },
+    "ring": {
+     "value": 0,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "the center has no ring length (CK-2)"
+    },
+    "ring_step": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "index 1 is the center, so ring 0 and no step"
+    },
+    "grid_x": {
+     "value": 0,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": 0,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "index 1 is the center, so ring 0 and no step"
+    },
+    "ray_class": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    },
+    "angle": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-018",
+   "description": "First step of the spiral",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 2,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:081720a04f4df348045289e4a557553307a19f8eb96cf31daf40c8acd8a34ef4",
+   "branches": [
+    "CK-4b",
+    "CK-5a"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 2,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "2-1+1=2; zero cell 4-3+1=2; step 0"
+    },
+    "ring": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 8,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 0,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "2-1+1=2; zero cell 4-3+1=2; step 0"
+    },
+    "grid_x": {
+     "value": -1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": 0,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": 0,
+     "expected_origin": "primary_text",
+     "origin_ref": "line drawn through the cell on chart p. 402"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 0"
+    },
+    "angle": {
+     "value": {
+      "num": 0,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-019",
+   "description": "First cell of a ring, one step before the zero line",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 10,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:462777ed199ea9086eca266a03e062d6af7d808b87864f02ee48f7334ffc0d53",
+   "branches": [
+    "CK-4f",
+    "CK-5a"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 10,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 16-6+1=11; 10-11=-1; -1+16=15; 2x15/2=15"
+    },
+    "ring": {
+     "value": 2,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 16,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 15,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 16-6+1=11; 10-11=-1; -1+16=15; 2x15/2=15"
+    },
+    "grid_x": {
+     "value": -2,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": -1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": 15,
+     "expected_origin": "primary_text",
+     "origin_ref": "line drawn through the cell on chart p. 402"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 15"
+    },
+    "angle": {
+     "value": {
+      "num": 675,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-020",
+   "description": "Left side, upper half",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 12,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:42f80f392a4302b0046112456bc7deb40c78bca6507af48d6e8a7efbce0bcd47",
+   "branches": [
+    "CK-4b",
+    "CK-5a"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 12,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "12-11=1; 2x1/2=1"
+    },
+    "ring": {
+     "value": 2,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 16,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 1,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "12-11=1; 2x1/2=1"
+    },
+    "grid_x": {
+     "value": -2,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "line drawn through the cell on chart p. 402"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 1"
+    },
+    "angle": {
+     "value": {
+      "num": 45,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-021",
+   "description": "Top side, on no line",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 35,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:6ad105154fe07e7a118cb412e002604b41a292cdb12184dbff5ddb82996d7db3",
+   "branches": [
+    "CK-4c",
+    "CK-5b"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 35,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 36-9+1=28; 35-28=7; 2x7/3 leaves remainder 2"
+    },
+    "ring": {
+     "value": 3,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 24,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 7,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 36-9+1=28; 35-28=7; 2x7/3 leaves remainder 2"
+    },
+    "grid_x": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": 3,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 36-9+1=28; 35-28=7; 2x7/3 leaves remainder 2"
+    },
+    "ray_class": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    },
+    "angle": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-022",
+   "description": "Right side; Gann points to 66 on this chart (p. 393)",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 66,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:e01a500c99f4f9d592c1510dc1e945dea3d20f3452c5a78bf759b4bb76771900",
+   "branches": [
+    "CK-4d",
+    "CK-5b"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 66,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 64-12+1=53; 66-53=13; 2x13/4 leaves remainder 2"
+    },
+    "ring": {
+     "value": 4,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 32,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 13,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 64-12+1=53; 66-53=13; 2x13/4 leaves remainder 2"
+    },
+    "grid_x": {
+     "value": 4,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": 3,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 64-12+1=53; 66-53=13; 2x13/4 leaves remainder 2"
+    },
+    "ray_class": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    },
+    "angle": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-023",
+   "description": "Bottom side",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 48,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:151db2203a133db26188f7d1f9bbd7f691420949b7bd6e81775017c3b6edcc13",
+   "branches": [
+    "CK-4e",
+    "CK-5b"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 48,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "48-28=20; 2x20/3 leaves remainder 1"
+    },
+    "ring": {
+     "value": 3,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 24,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 20,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "48-28=20; 2x20/3 leaves remainder 1"
+    },
+    "grid_x": {
+     "value": -2,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": -3,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "48-28=20; 2x20/3 leaves remainder 1"
+    },
+    "ray_class": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    },
+    "angle": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-024",
+   "description": "Left side, lower half, on no line",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 26,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:81bd82d2a140d5484dd136c9fc69447635f5020efc3fe9d5e492241340515c45",
+   "branches": [
+    "CK-4f",
+    "CK-5b"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 26,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "26-28=-2; -2+24=22; 2x22/3 leaves remainder 2"
+    },
+    "ring": {
+     "value": 3,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 24,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 22,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "26-28=-2; -2+24=22; 2x22/3 leaves remainder 2"
+    },
+    "grid_x": {
+     "value": -3,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": -2,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "26-28=-2; -2+24=22; 2x22/3 leaves remainder 2"
+    },
+    "ray_class": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    },
+    "angle": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-025",
+   "description": "45 degree angles cross at 325",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 325,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:97dc5aaf2e97819b5e983b5d2dc0f37b3ce33969a0154c140188aee0b720849c",
+   "branches": [
+    "CK-4c",
+    "CK-5a"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 325,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 324-27+1=298; 325-298=27; 2x27/9=6"
+    },
+    "ring": {
+     "value": 9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 72,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 27,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 324-27+1=298; 325-298=27; 2x27/9=6"
+    },
+    "grid_x": {
+     "value": 9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": 9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": 6,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391, Square of Nine: angles of 45 degrees cross at 325; chart p. 402"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 6"
+    },
+    "angle": {
+     "value": {
+      "num": 135,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-026",
+   "description": "361 closes the square of 19",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 361,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:a67db096a9b28eeb490fb2acfb55ff5085efbaae14938af4bcc3c5d033652f25",
+   "branches": [
+    "CK-4e",
+    "CK-5a"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 361,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "361-298=63; 2x63/9=14"
+    },
+    "ring": {
+     "value": 9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 72,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 63,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "361-298=63; 2x63/9=14"
+    },
+    "grid_x": {
+     "value": -9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": -9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": 14,
+     "expected_origin": "primary_text",
+     "origin_ref": "line drawn through the cell on chart p. 402; p. 391: 361 is 19 times 19"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 14"
+    },
+    "angle": {
+     "value": {
+      "num": 315,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-027",
+   "description": "With 0 in the center the same corner is 360",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 0
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 360,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:2b2a89a955a38a20a8dd95c00aa26c5d48ed89dce147a6b84ce74af718664f3f",
+   "branches": [
+    "CK-4e",
+    "CK-5a"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 361,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391, Six Squares of Nine: 361, or 360 when the first space is blank or 0"
+    },
+    "ring": {
+     "value": 9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 72,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 63,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "360-0+1=361; 361-298=63; 2x63/9=14"
+    },
+    "grid_x": {
+     "value": -9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": -9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": 14,
+     "expected_origin": "primary_text",
+     "origin_ref": "line drawn through the cell on chart p. 402"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 14"
+    },
+    "angle": {
+     "value": {
+      "num": 315,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-028",
+   "description": "The center when it holds 0",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 0
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 0,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:2668f99305707c3e96aa24a62b8ffff1c6552641a045887a225a28c3c828876d",
+   "branches": [
+    "CK-4a",
+    "CK-5c"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391, Six Squares of Nine: the first space may be 0"
+    },
+    "ring": {
+     "value": 0,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "the center has no ring length (CK-2)"
+    },
+    "ring_step": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "0-0+1=1, the center"
+    },
+    "grid_x": {
+     "value": 0,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": 0,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "0-0+1=1, the center"
+    },
+    "ray_class": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    },
+    "angle": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "on no line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-029",
+   "description": "Last printed cell",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 1089,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:fd206aebabaa4dc52f4fe224ab27d54e2e24e204c07f429441dd7efe3a9b1685",
+   "branches": [
+    "CK-4e",
+    "CK-5a"
+   ],
+   "expected": {
+    "spiral_index": {
+     "value": 1089,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 1024-48+1=977; 1089-977=112; 2x112/16=14"
+    },
+    "ring": {
+     "value": 16,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, bands counted outward from the center"
+    },
+    "ring_length": {
+     "value": 128,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "8 x ring"
+    },
+    "ring_step": {
+     "value": 112,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "zero cell 1024-48+1=977; 1089-977=112; 2x112/16=14"
+    },
+    "grid_x": {
+     "value": -16,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "grid_y": {
+     "value": -16,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, position counted from the center"
+    },
+    "ray_index": {
+     "value": 14,
+     "expected_origin": "primary_text",
+     "origin_ref": "line drawn through the cell on chart p. 402"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 14"
+    },
+    "angle": {
+     "value": {
+      "num": 315,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-030",
+   "description": "With 0 in the center every cell on the line is one lower",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 0
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 14,
+    "ring_from": 1,
+    "ring_to": 3,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:bd6d2b81c85280400faa336cb12f8b4592123e7e8dcd8858258021fecd20a96c",
+   "branches": [
+    "CK-6a"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 14,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 14"
+    },
+    "angle": {
+     "value": {
+      "num": 315,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "cells": {
+     "value": [
+      {
+       "ring": 1,
+       "cell_value": 8
+      },
+      {
+       "ring": 2,
+       "cell_value": 24
+      },
+      {
+       "ring": 3,
+       "cell_value": 48
+      }
+     ],
+     "expected_origin": "hand_derivation",
+     "origin_ref": "9, 25, 49 (chart p. 402) less 1 each (CK-1, p. 391)"
+    }
+   }
+  },
+  {
+   "vector_id": "SPIRAL-031",
+   "description": "The unspecified profile is rejected",
+   "lineage_profile": "even_square_center_4",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 9,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:5ce098746e448712c3f434aa692f34cf076d3ef9b21df0dc9ad1c67e8beee45b",
+   "branches": [
+    "CK-7.1"
+   ],
+   "expected_error": {
+    "value": "E_PROFILE_UNSPECIFIED",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 1"
+   }
+  },
+  {
+   "vector_id": "SPIRAL-032",
+   "description": "A fraction is rejected",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 22.5,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:0497d7b4cbd66604a3b21c9d140b981d2a122ed54f28a992d44b493bf4b09092",
+   "branches": [
+    "CK-7.2"
+   ],
+   "expected_error": {
+    "value": "E_NOT_INTEGER",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 2; 22.5 is not whole"
+   }
+  },
+  {
+   "vector_id": "SPIRAL-033",
+   "description": "0 is below the center value 1",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 0,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:d3a3c47f53104f03af7a033ac5bc578dbe03c2ba03869b151cd4d4135c4ae097",
+   "branches": [
+    "CK-7.3"
+   ],
+   "expected_error": {
+    "value": "E_VALUE_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 3; 0 is below 1"
+   }
+  },
+  {
+   "vector_id": "SPIRAL-034",
+   "description": "One above the size limit",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "locate_cell",
+    "cell_value": 9007199254740992,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:62f87e1941bc1efddbf0d4b521e60b9462614d0de2882c49b1fd2ebd4fe3b8e3",
+   "branches": [
+    "CK-7.3"
+   ],
+   "expected_error": {
+    "value": "E_VALUE_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 3; one above the limit"
+   }
+  },
+  {
+   "vector_id": "SPIRAL-035",
+   "description": "Ring 0 is on no line",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 0,
+    "ring_from": 0,
+    "ring_to": 3,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:9d0c184d36efc934a614f805d3726057edb38566f1b5342fa77bde203fdcdede",
+   "branches": [
+    "CK-7.4"
+   ],
+   "expected_error": {
+    "value": "E_RING_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 4; ring_from is below 1"
+   }
+  },
+  {
+   "vector_id": "SPIRAL-036",
+   "description": "Rings given backwards",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 0,
+    "ring_from": 3,
+    "ring_to": 2,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:f40c8243ce12d4b56f3c2a7413f34e83f6cddccbe0b1cda09b67c0188e6e36e7",
+   "branches": [
+    "CK-7.4"
+   ],
+   "expected_error": {
+    "value": "E_RING_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 4; ring_to is below ring_from"
+   }
+  },
+  {
+   "vector_id": "SPIRAL-037",
+   "description": "There is no line 16",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "center_value": 1
+   },
+   "inputs": {
+    "module": "spiral_square",
+    "operation": "ray_series",
+    "ray_index": 16,
+    "ring_from": 1,
+    "ring_to": 2,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:ff0db259cb09d10f9b17832c2cb62d3def7126c87e6c0dd7299d91dbb993ca6a",
+   "branches": [
+    "CK-7.5"
+   ],
+   "expected_error": {
+    "value": "E_RAY_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 5; lines are 0 to 15"
+   }
+  },
+  {
+   "vector_id": "COLUMN-001",
+   "description": "First Square of Nine",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "square_bounds",
+    "square_number": 1,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:9d35ec1ccd554ec8770e5b0475eb917973cf8550c5c40bcce3cfbf6be4be4fbe",
+   "branches": [
+    "CS-2"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "first_value": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "last_value": {
+     "value": 81,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 390"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-002",
+   "description": "Second",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "square_bounds",
+    "square_number": 2,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:c498b8fc9b39a019b930dcdc6366c4b900a884f1a557f1db5a8fd6d63152e529",
+   "branches": [
+    "CS-2"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 2,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "first_value": {
+     "value": 82,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 404"
+    },
+    "last_value": {
+     "value": 162,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 390"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-003",
+   "description": "Third",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "square_bounds",
+    "square_number": 3,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:6954d1f149677a60d9331571b802a6f9d03b792c33a6dda52c712cc1cd409535",
+   "branches": [
+    "CS-2"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 3,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "first_value": {
+     "value": 163,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 404"
+    },
+    "last_value": {
+     "value": 243,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS pp. 390-391"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-004",
+   "description": "Fourth",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "square_bounds",
+    "square_number": 4,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:4fe328a8c401e44ed0117ed5d96661651c15c4969054c6c1dabad37a15b2358c",
+   "branches": [
+    "CS-2"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 4,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "first_value": {
+     "value": 244,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 404"
+    },
+    "last_value": {
+     "value": 324,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-005",
+   "description": "Sixth, the last one drawn",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "square_bounds",
+    "square_number": 6,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:1da8f7b36023334c941254d211bab6ae814fb4a7c46e9cf8d5eddd3ed0493fb7",
+   "branches": [
+    "CS-2"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 6,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "first_value": {
+     "value": 406,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 404"
+    },
+    "last_value": {
+     "value": 486,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391, six times 81"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-006",
+   "description": "Ninth",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "square_bounds",
+    "square_number": 9,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:47de998a1a15c226fde9041be3addac238606c2bfedfbca06b04ef181a1f8d1a",
+   "branches": [
+    "CS-2"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 9,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "first_value": {
+     "value": 649,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "729-81+1=649"
+    },
+    "last_value": {
+     "value": 729,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 391, nine times 81"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-007",
+   "description": "Center of the first square, where the diagonals cross",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 41,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:828a8241e48a8d2c005847f9d87c675225f9924b97fd4684cff68c4709ed4f40",
+   "branches": [
+    "CS-1",
+    "CS-3a",
+    "CS-3b"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "column": {
+     "value": 5,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "row": {
+     "value": 5,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "line_ids": {
+     "value": [
+      "diagonal_up",
+      "diagonal_down"
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-008",
+   "description": "Top right corner",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 81,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:232505fa20b60e4aeb7f6a834e1a295312b73f3a94897bf524a9115baf9bb918",
+   "branches": [
+    "CS-1",
+    "CS-3a"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "column": {
+     "value": 9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "row": {
+     "value": 9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "line_ids": {
+     "value": [
+      "diagonal_up"
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-009",
+   "description": "Top of the first column",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 9,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:22c4e844daea2e9e0e9beeaa84451504150a59b180edf83608f0d188703fdbab",
+   "branches": [
+    "CS-1",
+    "CS-3b"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "column": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "row": {
+     "value": 9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "line_ids": {
+     "value": [
+      "diagonal_down"
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-010",
+   "description": "A cell on no line",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 2,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:c71980b0dc96c0dc256fc40a7885529ddf5a04ad696c82a171f4d81f81f52abc",
+   "branches": [
+    "CS-1",
+    "CS-3none"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "column": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "row": {
+     "value": 2,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 403"
+    },
+    "line_ids": {
+     "value": [],
+     "expected_origin": "hand_derivation",
+     "origin_ref": "row and column differ and do not add up to side + 1"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-011",
+   "description": "Second square, top of its first column",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 90,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:a1fc22df6f8e1b8acb82465201e7580e39a5dd6a185c41b95c66de4f8e9f85ad",
+   "branches": [
+    "CS-1",
+    "CS-3b"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 2,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 404"
+    },
+    "column": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 404"
+    },
+    "row": {
+     "value": 9,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 404"
+    },
+    "line_ids": {
+     "value": [
+      "diagonal_down"
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS plate p. 404"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-012",
+   "description": "181 in the grand center",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 19
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 181,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:6da0761ea09d7f1880ef08e66a831cfc672362617b36f529efba7b36742ceb1a",
+   "branches": [
+    "CS-1",
+    "CS-3a",
+    "CS-3b",
+    "CS-3c",
+    "CS-3d"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "column": {
+     "value": 10,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "row": {
+     "value": 10,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "line_ids": {
+     "value": [
+      "diagonal_up",
+      "diagonal_down",
+      "middle_row",
+      "middle_column"
+     ],
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392: lines from the four corners and from East, West, North and South meet at 181"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-013",
+   "description": "Top of the first column of 19",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 19
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 19,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:589067123d3b2502066778bc1fbd93eae7e353bfec99089b80b497a3d593c5eb",
+   "branches": [
+    "CS-1",
+    "CS-3b"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "column": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "row": {
+     "value": 19,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "line_ids": {
+     "value": [
+      "diagonal_down"
+     ],
+     "expected_origin": "hand_derivation",
+     "origin_ref": "1+19=20=side+1"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-014",
+   "description": "Last cell of the Square of the Circle",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 19
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 361,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:36dc9a8f56b3c10546fa53efea81c0ece665138b5460cfd2fe7255558de58b8c",
+   "branches": [
+    "CS-1",
+    "CS-3a"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "column": {
+     "value": 19,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "row": {
+     "value": 19,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "line_ids": {
+     "value": [
+      "diagonal_up"
+     ],
+     "expected_origin": "hand_derivation",
+     "origin_ref": "row 19 = column 19"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-015",
+   "description": "Middle row, first column",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 19
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 10,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:a5d6a54d403468b73000e878188311d04d1a35a414ab2a6ba99c4c016203133b",
+   "branches": [
+    "CS-1",
+    "CS-3c"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "column": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "row": {
+     "value": 10,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "line_ids": {
+     "value": [
+      "middle_row"
+     ],
+     "expected_origin": "hand_derivation",
+     "origin_ref": "row 10; column 1"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-016",
+   "description": "Middle column, top row",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 19
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 190,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:374d710e04ca5c3ca2db4967d4f364d21bc2b64d193b2b4c74c19c0ed8192c6a",
+   "branches": [
+    "CS-1",
+    "CS-3d"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "column": {
+     "value": 10,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "row": {
+     "value": 19,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "line_ids": {
+     "value": [
+      "middle_column"
+     ],
+     "expected_origin": "hand_derivation",
+     "origin_ref": "column 10; row 19"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-017",
+   "description": "The one Square of the Circle",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 19
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "square_bounds",
+    "square_number": 1,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:dfee6689a3dd8c575f1cd9f0b7fba395d2b7389c303da89ec6b8a980c564ebf5",
+   "branches": [
+    "CS-2"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "first_value": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392"
+    },
+    "last_value": {
+     "value": 361,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392, 19 by 19; p. 391, 361"
+    }
+   }
+  },
+  {
+   "vector_id": "COLUMN-018",
+   "description": "362 is past the Square of the Circle",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 19
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 362,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:f90a05660f58458629c54ba48dc2603f33a0db778822d221469be20f4a90db1e",
+   "branches": [
+    "CS-4"
+   ],
+   "expected_error": {
+    "value": "E_VALUE_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CS-4; the highest is 361"
+   }
+  },
+  {
+   "vector_id": "COLUMN-019",
+   "description": "0 is below 1",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 0,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:c162a09a2343d9190e781dac0bbc84c2f0c71aaaa98301ef40ed6e119dff2c28",
+   "branches": [
+    "CS-4"
+   ],
+   "expected_error": {
+    "value": "E_VALUE_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CS-4; the lowest is 1"
+   }
+  },
+  {
+   "vector_id": "COLUMN-020",
+   "description": "A second Square of the Circle does not exist",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 19
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "square_bounds",
+    "square_number": 2,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:44b21e9c1ebce4dcea4fa6bb3b01f5ad37719e8a946e865e3296839ef10befb5",
+   "branches": [
+    "CS-4"
+   ],
+   "expected_error": {
+    "value": "E_VALUE_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CS-4; only square 1 for side 19"
+   }
+  },
+  {
+   "vector_id": "COLUMN-021",
+   "description": "A fraction is rejected",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 40.5,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:051507edc52c0d629352986f84202f6079af7a2da26efc6e85c1501d4101eead",
+   "branches": [
+    "CK-7.2"
+   ],
+   "expected_error": {
+    "value": "E_NOT_INTEGER",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 2"
+   }
+  },
+  {
+   "vector_id": "COLUMN-022",
+   "description": "There is no square 0",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "square_bounds",
+    "square_number": 0,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:a2144e3b33dfad3b9d212de3349fcc5d0813f1d149c40b4e3e9cb2b5e2f14f74",
+   "branches": [
+    "CS-4"
+   ],
+   "expected_error": {
+    "value": "E_VALUE_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CS-4; square_number starts at 1"
+   }
+  },
+  {
+   "vector_id": "COLUMN-023",
+   "description": "A square past the size limit",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "square_bounds",
+    "square_number": 9007199254740991,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:e20fbc51b638cf0f01bc4c454c7b807f12c212904c213e898290821f207805ef",
+   "branches": [
+    "CS-4"
+   ],
+   "expected_error": {
+    "value": "E_VALUE_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CS-4; 81 times the limit is above the limit"
+   }
+  },
+  {
+   "vector_id": "COLUMN-024",
+   "description": "A value past the size limit",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 9
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 9007199254740992,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:058d015d0cc0c0a4d502b69eca8293247bdbe8ab85a3eec3e48a908879630056",
+   "branches": [
+    "CS-4"
+   ],
+   "expected_error": {
+    "value": "E_VALUE_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CS-4; one above the limit"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+manifest_version: "1.0"
+system_id: "<slug>"                     # e.g., "kp-astrology" | "bazi" | "qmdj" | "hellenistic" | "iching"
+system_name: "<Traditional Name>"
+primary_language: "<ISO code / script>" # e.g., "zh-Hant" | "sa-Deva" | "grc" | "en"
+
+scope:
+  included_modules: ["<mod_a>", "<mod_b>"]
+  # Examples:
+  #   KP Astrology: ["rasi_bhava_core", "vimshottari_dasha", "ruling_planets", "sub_lord_tables"]
+  #   BaZi:         ["four_pillars", "luck_pillars_dayun", "hidden_stems_ten_gods"]
+  #   QMDJ:         ["shi_jia_pan", "nian_jia_pan"]
+  #   Hellenistic:  ["natal_whole_sign", "annual_profections", "zodiacal_releasing"]
+  excluded: ["<out_of_scope_branches>", "prose_interpretation", "ui", "production_runtime_code"]
+
+metamodel:
+  primitive_units: "<e.g., 12 Rashis + 27 Nakshatras + 249 Sub-Lords | 10 Stems + 12 Branches | 8 Trigrams>"
+  placements: "<e.g., planetary longitudes & house cusps | 9 palaces + 8 doors/stars/deities>"
+  cycle_engines: "<e.g., Vimshottari balance | Da-Yun decade pillars | Ju rotation>"
+  computed_indices: "<e.g., Significators A-D | Day Master strength | Zhu/Ke/Ding-Suan>"
+  relational_flags: "<e.g., aspects/yogas/RPs | clashes/combines/punishments | Ge/Yan/Ji/Po/Qiu>"
+
+active_ports:
+  astronomical: false   # true for continuous sky systems (Jyotish, KP, Hellenistic, Western)
+  calendrical: true     # true for calendar/solar-term/pillar systems (Tai-Yi, QMDJ, BaZi, Zi Wei)
+  cast: false           # true for entropy/divinatory draws (I Ching coins/yarrow, Geomancy, Tarot)
+
+boundary_toggles:
+  - "<e.g., ayanamsa_model: kp_new | kp_old | lahiri>"
+  - "<e.g., house_system: placidus | whole_sign | sripati>"
+  - "<e.g., year_rollover: lichun | dongzhi | lunar_new_year>"
+  - "<e.g., day_rollover: sunrise | midnight | zi_shi_split>"
+  - "<e.g., clock_basis: true_solar_time | local_mean_time | civil_tz>"
+  - "<e.g., year_length_basis: savana_360 | sidereal | tropical>"
+
+quantization_policy:
+  angular_unit: "<deg | arcmin | arcsec | n/a>"
+  rounding_mode: "<half_even | floor | truncate | n/a>"
+  max_epsilon_boundary: "<e.g., 0.0002778 deg (1 arcsec) | n/a>"
+
+canon_candidates:
+  - "<Primary classical/foundational text #1>"
+  - "<Primary classical/foundational text #2>"
+max_lineage_profiles: 2
+
+ocr_confusion_watchlist:
+  - "<e.g., zh-Hant: 戊/戌, 巳/已, 干/千, 未/末 | sa-Deva: म/भ, व/ब, घ/ध>"
+
+test_span:
+  modern_range: "1900-01-01 to 2100-12-31"
+  historical_bridge_needed: true   # e.g., reign years, Saka/Vikram Samvat, Julian pre-1582
+
+serialization:
+  canonical_scheme: "RFC8785-JCS"
+  chart_id_formula: "sha256(JCS({boundary_params, inputs, lineage_profile}))"
+  chart_id_format: "sha256:<64-lowercase-hex>"

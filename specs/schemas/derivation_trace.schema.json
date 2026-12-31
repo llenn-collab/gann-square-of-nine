@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "derivation_trace.schema.json",
+  "title": "DerivationTrace",
+  "description": "Ordered, append-only working for one chart. Linked to ChartState by chart_id alone.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "chart_id",
+    "lineage_profile",
+    "steps"
+  ],
+  "properties": {
+    "chart_id": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "lineage_profile": {
+      "enum": [
+        "odd_square_center_1",
+        "even_square_center_4"
+      ]
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "step_id",
+          "rule_ref",
+          "table_ref",
+          "provenance_ref",
+          "formula",
+          "inputs",
+          "intermediates",
+          "remainders",
+          "output"
+        ],
+        "properties": {
+          "step_id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "rule_ref": {
+            "type": "string",
+            "pattern": "^(CK|SP|CS)-[0-9]+[a-f]?$"
+          },
+          "table_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "provenance_ref": {
+            "type": "string"
+          },
+          "formula": {
+            "type": "string"
+          },
+          "inputs": {
+            "type": "object"
+          },
+          "intermediates": {
+            "type": "object"
+          },
+          "remainders": {
+            "type": "object"
+          },
+          "output": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}

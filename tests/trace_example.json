@@ -1,0 +1,100 @@
+{
+  "note": "Worked by hand for SPIRAL-022. Shows the shape of a DerivationTrace.",
+  "trace": {
+    "chart_id": "sha256:e01a500c99f4f9d592c1510dc1e945dea3d20f3452c5a78bf759b4bb76771900",
+    "lineage_profile": "odd_square_center_1",
+    "steps": [
+      {
+        "step_id": 1,
+        "rule_ref": "CK-1",
+        "table_ref": null,
+        "provenance_ref": "GANN-MSMC-WITS p. 391",
+        "formula": "spiral_index = cell_value - center_value + 1",
+        "inputs": {
+          "cell_value": 66,
+          "center_value": 1
+        },
+        "intermediates": {},
+        "remainders": {},
+        "output": {
+          "spiral_index": 66
+        }
+      },
+      {
+        "step_id": 2,
+        "rule_ref": "CK-2",
+        "table_ref": null,
+        "provenance_ref": "GANN-MSMC-WITS chart p. 402",
+        "formula": "ring = (isqrt(spiral_index - 1) + 1) div 2",
+        "inputs": {
+          "spiral_index": 66
+        },
+        "intermediates": {
+          "square_root_floor": 8
+        },
+        "remainders": {
+          "ring": 1
+        },
+        "output": {
+          "ring": 4,
+          "ring_length": 32
+        }
+      },
+      {
+        "step_id": 3,
+        "rule_ref": "CK-3",
+        "table_ref": null,
+        "provenance_ref": "GANN-MSMC-WITS chart p. 402",
+        "formula": "ring_step = spiral_index - zero_index",
+        "inputs": {
+          "spiral_index": 66,
+          "ring": 4
+        },
+        "intermediates": {
+          "zero_index": 53
+        },
+        "remainders": {},
+        "output": {
+          "ring_step": 13
+        }
+      },
+      {
+        "step_id": 4,
+        "rule_ref": "CK-4d",
+        "table_ref": null,
+        "provenance_ref": "GANN-MSMC-WITS chart p. 402",
+        "formula": "grid_x = k; grid_y = 4k - m",
+        "inputs": {
+          "ring": 4,
+          "ring_step": 13
+        },
+        "intermediates": {},
+        "remainders": {},
+        "output": {
+          "grid_x": 4,
+          "grid_y": 3
+        }
+      },
+      {
+        "step_id": 5,
+        "rule_ref": "CK-5b",
+        "table_ref": "rays",
+        "provenance_ref": "GANN-MSMC-WITS chart p. 402",
+        "formula": "2 * ring_step / ring",
+        "inputs": {
+          "ring": 4,
+          "ring_step": 13
+        },
+        "intermediates": {},
+        "remainders": {
+          "ray_index": 2
+        },
+        "output": {
+          "ray_index": null,
+          "ray_class": null,
+          "angle": null
+        }
+      }
+    ]
+  }
+}

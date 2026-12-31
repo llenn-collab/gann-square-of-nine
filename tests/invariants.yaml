@@ -1,0 +1,14 @@
+# Properties every engine must hold. They are checked over ranges, beside the point fixtures.
+invariants_version: "1.0"
+invariants:
+  - {id: INV-01, module: spiral_square, rule_ref: CK-4, statement: "Cells 1 to 1089 fill the grid from -16 to 16 on both axes, each place once."}
+  - {id: INV-02, module: spiral_square, rule_ref: CK-4, statement: "Two cells that follow each other always share a side."}
+  - {id: INV-03, module: spiral_square, rule_ref: CK-2, statement: "Ring k has 8k cells and closes at (2k+1) squared."}
+  - {id: INV-04, module: spiral_square, rule_ref: CK-5, statement: "Every odd square above 1 is on line 14 (315 degrees)."}
+  - {id: INV-05, module: spiral_square, rule_ref: CK-5, statement: "A half turn (4k steps) from a cell on line j lands on line (j + 8) mod 16, at the opposite grid position."}
+  - {id: INV-06, module: spiral_square, rule_ref: CK-6, statement: "Even-numbered lines have one cell on every ring; odd-numbered lines have one on even rings and none on odd rings."}
+  - {id: INV-07, module: spiral_square, rule_ref: CK-6, statement: "locate_cell on every cell that ray_series returns gives back the same ring and line."}
+  - {id: INV-08, module: spiral_square, rule_ref: CK-1, statement: "Changing center_value from 1 to 0 lowers every cell value by 1 and changes nothing else in the result."}
+  - {id: INV-09, module: column_square, rule_ref: CS-1, statement: "In each square every column and row pair is used exactly once."}
+  - {id: INV-10, module: column_square, rule_ref: CS-1, statement: "cell_value = (square_number - 1) * s*s + (column - 1) * s + row."}
+  - {id: INV-11, module: column_square, rule_ref: CS-3, statement: "Each line of a square passes through exactly s cells."}
