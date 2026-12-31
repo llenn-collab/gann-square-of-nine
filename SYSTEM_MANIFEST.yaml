@@ -7,15 +7,15 @@ primary_language: "en"
 
 scope:                                    # ADR-0003
   included_modules:
-    - "spiral_square"                     # the 33 x 33 spiral that starts at 1 in the center (course p. 402)
+    - "spiral_square"                     # the 33 x 33 spiral that starts at 1 in the center (course p. 402), and the even squares (pp. 415-417)
     - "column_square"                     # the 9 x 9 column squares and the 19 x 19 Square of the Circle (pp. 403-405)
-    - "season_ring"                       # the calendar dates and hours Gann wrote round the spiral (pp. 402, 436)
+    - "season_ring"                       # the calendar dates and hours Gann wrote round the spiral (pp. 402, 415, 387, 436)
   excluded:
     - "master_twelve_chart"
     - "hexagon_chart"
     - "master_360_degree_circle_chart"
     - "permanent_name_and_exchange_charts"
-    - "square_root_price_levels"          # modern rule, no primary source found so far; see DECISION-001
+    - "square_root_price_levels"          # modern rule, not found anywhere in the base compilation; see DECISION-001
     - "trading_signals_and_forecasts"
     - "prose_interpretation"
     - "ui"
@@ -24,7 +24,7 @@ scope:                                    # ADR-0003
 metamodel:
   primitive_units: "positive whole numbers, one per cell"
   placements: "ring, ring step and grid position on the spiral; square, column and row on the column squares"
-  cycle_engines: "one trip round a ring (8 x ring cells); one filled square (81 or 361 cells)"
+  cycle_engines: "one trip round a ring (8 x ring cells, or 8 x ring - 4 on the even square); one filled square (81 or 361 cells)"
   computed_indices: "ring number, ring step, square number"
   relational_flags: "the 16 angle lines of the spiral; diagonals and middle lines of the column squares"
 
@@ -33,10 +33,13 @@ active_ports:
   calendrical: true                       # used by season_ring only; other modules pin it as null
   cast: false
 
-boundary_toggles:                         # first value is the default; ADR-0002 and ADR-0004
-  - "center_value: 1 | 0"                 # spiral_square
+boundary_toggles:                         # first value is the default; ADR-0002, ADR-0003, ADR-0006 and ADR-0009
+  - "center_value: 1 | 0"                 # spiral_square, odd square
+  - "chart_layout: clockwise_from_left | counterclockwise_from_right"   # spiral_square, even square
+  - "price_base: 0 | any whole number"    # spiral_square, even square
+  - "price_step: 1 | any whole number from 1"   # spiral_square, even square
   - "column_side: 9 | 19"                 # column_square
-  - "season_start: march_21_chart | march_20_text"   # season_ring, not yet specified (GAP-003)
+  - "season_start: march_21_chart | march_20_text"   # season_ring
 
 quantization_policy:                      # ADR-0005
   angular_unit: "deg, as an exact fraction {num, den}"
@@ -45,6 +48,8 @@ quantization_policy:                      # ADR-0005
 
 canon_candidates:
   - "W. D. Gann, Master Charts (lesson, signed, undated, editor dates it c. early 1931), with its chart plates"
+  - "W. D. Gann, Method for Forecasting the Stock Market (signed, 17 January 1931): an earlier print of the Square of Nine lesson"
+  - "W. D. Gann, Master Calculator for Weekly Time Periods (signed, 10 January 1955)"
   - "W. D. Gann, Time and Price Resistance Levels (signed, 26 January 1955)"
   - "W. D. Gann, Master Commodities Course (not yet read, GAP-005)"
 max_lineage_profiles: 2

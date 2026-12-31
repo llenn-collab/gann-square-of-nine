@@ -12,3 +12,12 @@ invariants:
   - {id: INV-09, module: column_square, rule_ref: CS-1, statement: "In each square every column and row pair is used exactly once."}
   - {id: INV-10, module: column_square, rule_ref: CS-1, statement: "cell_value = (square_number - 1) * s*s + (column - 1) * s + row."}
   - {id: INV-11, module: column_square, rule_ref: CS-3, statement: "Each line of a square passes through exactly s cells."}
+  - {id: INV-12, module: season_ring, rule_ref: SR-3, statement: "Each line is 90 minutes later than the one before it, and line 0 is 90 minutes later than line 15."}
+  - {id: INV-13, module: season_ring, rule_ref: SR-2, statement: "For every line that has a date, locate_date on that date gives the line back, under the same season_start."}
+  - {id: INV-14, module: season_ring, rule_ref: SR-1, statement: "Going round from line 0, the dates that are given run forward through one year and none repeats."}
+  - {id: INV-15, module: spiral_square, rule_ref: CK-12, statement: "Even square: cells 1 to 784 fill the grid from -14 to 14 on both axes without 0, each place once, in either layout."}
+  - {id: INV-16, module: spiral_square, rule_ref: CK-12, statement: "Even square: two cells that follow each other in one ring share a side. The last cell of a ring and the first cell of the next touch only at a corner, across the 0 degree line."}
+  - {id: INV-17, module: spiral_square, rule_ref: CK-10, statement: "Even square: ring k has 8k - 4 cells and closes at (2k) squared."}
+  - {id: INV-18, module: spiral_square, rule_ref: CK-13, statement: "Even square: each ring has exactly four cells on a line, its corners, on lines 2, 6, 10 and 14; ray_series returns the same cells."}
+  - {id: INV-19, module: spiral_square, rule_ref: CK-12, statement: "Even square: changing chart_layout changes the sign of grid_x and nothing else in the result."}
+  - {id: INV-20, module: spiral_square, rule_ref: CK-15, statement: "Even square: the price rises by price_step from each cell to the next."}

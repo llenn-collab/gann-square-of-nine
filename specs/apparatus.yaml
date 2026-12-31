@@ -12,7 +12,7 @@ entries:
     base_witness: "p. 391 and chart p. 402: one cell in the center, odd squares on the 315 degree line"
     variant_witness: "plates pp. 415, 416, 417: 1 to 4 fill a 2 x 2 center; ring lengths 4, 12, 20 and so on"
     rule_impact: "different cells on every angle"
-    selected_profile: "odd_square_center_1 is the default; even_square_center_4 is the alternate"
+    selected_profile: "odd_square_center_1 is the default; even_square_center_4 is the alternate (ADR-0009)"
 
   - id: AP-003
     subject: "moving a full turn: next cell on the line, or square root plus 2"
@@ -23,17 +23,17 @@ entries:
 
   - id: AP-004
     subject: "start of the season ring"
-    base_witness: "chart p. 402: March 21 at 0 degrees"
-    variant_witness: "text p. 436 (1955): March 20"
-    rule_impact: "the date at 0 degrees; six other eighth-of-a-year dates agree, and the September day on the chart could not be read"
-    selected_profile: "open (GAP-003)"
+    base_witness: "chart p. 402: March 21 at 0 degrees; the same in the lists on p. 387 (signed, 1955) and p. 431"
+    variant_witness: "list p. 436 (signed, 1955) and circle plates pp. 409 and 411: March 20"
+    rule_impact: "the date at 0 degrees; the other seven eighths of the year agree between pp. 387 and 436"
+    selected_profile: "march_21_chart is the default; march_20_text is a toggle (ADR-0006)"
 
   - id: AP-005
     subject: "arithmetic slip on the eggs plate, p. 417"
     base_witness: "cells 1 to 180 follow 1500 + 25 per cell, so cell 180 is 6000"
     variant_witness: "cell 181 is written 6125 where the same step gives 6025; the extra 100 is carried through cell 200 (6600)"
-    rule_impact: "none in Run 1; matters if price scaling is specified (GAP-002)"
-    selected_profile: "not applicable yet"
+    rule_impact: "the price of cells 181 to 200 on that plate"
+    selected_profile: "the constant step (CK-15): cell 181 is 6025. Plates pp. 415 and 416 keep one step throughout"
 
   - id: AP-006
     subject: "two charts called Square of Nine"
@@ -41,3 +41,31 @@ entries:
     variant_witness: "plate p. 403, titled Square of Nine: a 9 x 9 square filled by columns"
     rule_impact: "the same number has two unrelated places"
     selected_profile: "separate modules, spiral_square and column_square (ADR-0003)"
+
+  - id: AP-007
+    subject: "three numbers in the earlier print of the Square of Nine lesson"
+    base_witness: "pp. 391 and 392: the 45 degree list has 73, the list from 8 ends at 352, the grand center is 181"
+    variant_witness: "pp. 65 to 67 (signed, 17 January 1931): 75, 353 and 191 in the same places"
+    rule_impact: "none: plates pp. 402 and 405 show 73, 352 and 181, and the other numbers in each list lead to them. All other numbers agree"
+    selected_profile: "base witness"
+
+  - id: AP-008
+    subject: "other lists of season dates"
+    base_witness: "p. 387: May 5, June 21, August 5, September 22, November 8, December 21, February 4"
+    variant_witness: "pp. 158 and 159, counted from December 22: February 5, March 21, May 6, June 22, August 8, September 23, November 8, December 22. P. 431, as ends of periods: June 20, August 8, September 23"
+    rule_impact: "one to three days at six of the eighths"
+    selected_profile: "base witness; the variants are not offered as toggles because neither list describes this chart (ADR-0006)"
+
+  - id: AP-009
+    subject: "a date ring that starts at a market low"
+    base_witness: "chart p. 402 and plate p. 415: the year starts on March 21"
+    variant_witness: "plate p. 417, for eggs: the year starts at the low of May 28, 1932, with its own dates at the 16 lines"
+    rule_impact: "every date at the lines"
+    selected_profile: "base witness; no page gives a rule for the variant, so it is not specified"
+
+  - id: AP-010
+    subject: "direction of the even square"
+    base_witness: "plate p. 415: zero on the left, clockwise"
+    variant_witness: "plates pp. 416 and 417: zero on the right, counterclockwise"
+    rule_impact: "grid_x changes sign; ring, step, angle and price stay the same"
+    selected_profile: "clockwise_from_left is the default; counterclockwise_from_right is a toggle (ADR-0009)"

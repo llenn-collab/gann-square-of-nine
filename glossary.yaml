@@ -13,9 +13,9 @@ terms:
   - {id: cell_value, source_term: "number", meaning: "number written in a cell"}
   - {id: spiral_index, source_term: null, meaning: "count of cells from the center, which is 1"}
   - {id: zero_index, source_term: null, meaning: "spiral index of the cell on the 0 degree line of a ring"}
-  - {id: ring, source_term: null, meaning: "square band round the center; the center is 0"}
+  - {id: ring, source_term: null, meaning: "square band round the center; on the odd square the center is 0, on the even square the first four cells are 1"}
   - {id: ring_length, source_term: null, meaning: "number of cells in a ring"}
-  - {id: ring_step, source_term: null, meaning: "steps clockwise from the zero cell of the ring"}
+  - {id: ring_step, source_term: null, meaning: "steps along the ring, in the direction the numbers run, from its first cell at the 0 degree line"}
   - {id: grid_x, source_term: null, meaning: "cells right of the center"}
   - {id: grid_y, source_term: null, meaning: "cells above the center"}
   - {id: rays, source_term: "angles", meaning: "table of the 16 drawn lines"}
@@ -75,14 +75,26 @@ terms:
   - {id: confidence, source_term: null, meaning: "how well a row is supported"}
   - {id: VERIFIED_PRIMARY, source_term: null, meaning: "read at the primary source"}
   - {id: PROVISIONAL, source_term: null, meaning: "not settled"}
-  - {id: season_dates, source_term: null, meaning: "table of dates and hours, not yet used"}
-  - {id: chart_month_day, source_term: null, meaning: "date printed on the chart"}
-  - {id: chart_month, source_term: null, meaning: "month printed on the chart"}
+  - {id: season_dates, source_term: null, meaning: "table of the dates at the lines"}
+  - {id: season_hours, source_term: null, meaning: "table of the hours at the lines"}
+  - {id: season_start, source_term: "Spring season begins", meaning: "which printed first day of the year is used"}
+  - {id: march_21_chart, source_term: "March 21", meaning: "start of the year on chart p. 402 and in the lists on pp. 387 and 431"}
+  - {id: march_20_text, source_term: "March 20", meaning: "start of the year in the list on p. 436"}
+  - {id: month_day, source_term: null, meaning: "month and day, MM-DD, with no year"}
+  - {id: ray_date, source_term: null, meaning: "operation: date and hour at a line"}
+  - {id: locate_date, source_term: null, meaning: "operation: find the line of a date"}
   - {id: chart_hour, source_term: null, meaning: "hour printed on the chart, 24-hour clock"}
-  - {id: text_month_day, source_term: null, meaning: "date given in the 1955 text"}
   - {id: error_code, source_term: null, meaning: "the only output when an input check fails"}
-  - {id: E_PROFILE_UNSPECIFIED, source_term: null, meaning: "profile not specified yet"}
+  - {id: E_PROFILE_UNSPECIFIED, source_term: null, meaning: "profile not specified for this module"}
   - {id: E_NOT_INTEGER, source_term: null, meaning: "number is not whole"}
   - {id: E_VALUE_RANGE, source_term: null, meaning: "number outside the chart"}
   - {id: E_RING_RANGE, source_term: null, meaning: "ring range is not valid"}
   - {id: E_RAY_RANGE, source_term: null, meaning: "no such line"}
+  - {id: E_DATE_INVALID, source_term: null, meaning: "no date given, or no such day"}
+  - {id: E_PARAMS_INVALID, source_term: null, meaning: "boundary_params do not fit the module and profile"}
+  - {id: chart_layout, source_term: null, meaning: "where 0 degrees lies on the even square and which way the numbers run"}
+  - {id: clockwise_from_left, source_term: null, meaning: "layout of plate p. 415"}
+  - {id: counterclockwise_from_right, source_term: null, meaning: "layout of plates pp. 416 and 417"}
+  - {id: price, source_term: "Price", meaning: "price written in a cell of the even square"}
+  - {id: price_base, source_term: null, meaning: "price at the center of the even square"}
+  - {id: price_step, source_term: null, meaning: "price added by each cell"}

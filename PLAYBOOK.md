@@ -6,10 +6,10 @@ This is the routing page. Read only the slice you need.
 |---|---|
 | What is in scope, and defaults | `SYSTEM_MANIFEST.yaml` |
 | Where the work stands | `RUN_STATE.yaml`, then `GAP_REGISTER.md` |
-| Spiral formulas, angle lines, input checks | `specs/core_kernel.md` |
+| Spiral formulas for the odd and the even square, angle lines, input checks | `specs/core_kernel.md` |
 | Spiral operations | `specs/adapters/spiral_square.md` |
 | Column squares | `specs/adapters/column_square.md` |
-| Dates round the chart (not ready) | `specs/adapters/season_ring.md` |
+| Dates and hours round the chart | `specs/adapters/season_ring.md` |
 | Lookup tables | `specs/tables/` |
 | Output shapes | `specs/schemas/` |
 | Where sources disagree | `specs/apparatus.yaml` |

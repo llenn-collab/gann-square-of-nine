@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "chart_state.schema.json",
   "title": "ChartState",
-  "description": "Read model only. It holds results, never working or explanations. Covers the modules specified so far.",
+  "description": "Read model only. It holds results, never working or explanations.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -30,14 +30,17 @@
     "module": {
       "enum": [
         "spiral_square",
-        "column_square"
+        "column_square",
+        "season_ring"
       ]
     },
     "operation": {
       "enum": [
         "locate_cell",
         "ray_series",
-        "square_bounds"
+        "square_bounds",
+        "ray_date",
+        "locate_date"
       ]
     },
     "result": {
@@ -53,6 +56,9 @@
           },
           "operation": {
             "const": "locate_cell"
+          },
+          "lineage_profile": {
+            "const": "odd_square_center_1"
           }
         }
       },
@@ -165,7 +171,139 @@
             "const": "spiral_square"
           },
           "operation": {
+            "const": "locate_cell"
+          },
+          "lineage_profile": {
+            "const": "even_square_center_4"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "spiral_index",
+              "ring",
+              "ring_length",
+              "ring_step",
+              "grid_x",
+              "grid_y",
+              "ray_index",
+              "ray_class",
+              "angle",
+              "price"
+            ],
+            "properties": {
+              "spiral_index": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "ring": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "ring_length": {
+                "type": "integer",
+                "minimum": 4
+              },
+              "ring_step": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "grid_x": {
+                "type": "integer",
+                "not": {
+                  "const": 0
+                }
+              },
+              "grid_y": {
+                "type": "integer",
+                "not": {
+                  "const": 0
+                }
+              },
+              "ray_index": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 15
+              },
+              "ray_class": {
+                "enum": [
+                  "diagonal",
+                  null
+                ]
+              },
+              "angle": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "num",
+                  "den"
+                ],
+                "properties": {
+                  "num": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "den": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              },
+              "price": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          },
+          "boundary_params": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "chart_layout",
+              "price_base",
+              "price_step"
+            ],
+            "properties": {
+              "chart_layout": {
+                "enum": [
+                  "clockwise_from_left",
+                  "counterclockwise_from_right"
+                ]
+              },
+              "price_base": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "price_step": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "spiral_square"
+          },
+          "operation": {
             "const": "ray_series"
+          },
+          "lineage_profile": {
+            "const": "odd_square_center_1"
           }
         }
       },
@@ -250,6 +388,122 @@
                   0,
                   1
                 ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "spiral_square"
+          },
+          "operation": {
+            "const": "ray_series"
+          },
+          "lineage_profile": {
+            "const": "even_square_center_4"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "ray_index",
+              "ray_class",
+              "angle",
+              "cells"
+            ],
+            "properties": {
+              "ray_index": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+              },
+              "ray_class": {
+                "enum": [
+                  "cardinal",
+                  "diagonal",
+                  "intermediate",
+                  null
+                ]
+              },
+              "angle": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "num",
+                  "den"
+                ],
+                "properties": {
+                  "num": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "den": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              },
+              "cells": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "ring",
+                    "cell_value",
+                    "price"
+                  ],
+                  "properties": {
+                    "ring": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "cell_value": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "price": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "boundary_params": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "chart_layout",
+              "price_base",
+              "price_step"
+            ],
+            "properties": {
+              "chart_layout": {
+                "enum": [
+                  "clockwise_from_left",
+                  "counterclockwise_from_right"
+                ]
+              },
+              "price_base": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "price_step": {
+                "type": "integer",
+                "minimum": 1
               }
             }
           }
@@ -399,6 +653,229 @@
           },
           "operation": {
             "const": "ray_series"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "season_ring"
+          },
+          "operation": {
+            "const": "ray_date"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "ray_index",
+              "ray_class",
+              "angle",
+              "month_day",
+              "chart_hour"
+            ],
+            "properties": {
+              "ray_index": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+              },
+              "ray_class": {
+                "enum": [
+                  "cardinal",
+                  "diagonal",
+                  "intermediate"
+                ]
+              },
+              "angle": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "num",
+                  "den"
+                ],
+                "properties": {
+                  "num": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "den": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              },
+              "month_day": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+              },
+              "chart_hour": {
+                "type": "string",
+                "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+              }
+            }
+          },
+          "boundary_params": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "season_start"
+            ],
+            "properties": {
+              "season_start": {
+                "enum": [
+                  "march_21_chart",
+                  "march_20_text"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "season_ring"
+          },
+          "operation": {
+            "const": "locate_date"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "month_day",
+              "ray_index",
+              "ray_class",
+              "angle",
+              "chart_hour"
+            ],
+            "properties": {
+              "month_day": {
+                "type": "string",
+                "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+              },
+              "ray_index": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 15
+              },
+              "ray_class": {
+                "enum": [
+                  "cardinal",
+                  "diagonal",
+                  "intermediate",
+                  null
+                ]
+              },
+              "angle": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "num",
+                  "den"
+                ],
+                "properties": {
+                  "num": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "den": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              },
+              "chart_hour": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+              }
+            }
+          },
+          "boundary_params": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "season_start"
+            ],
+            "properties": {
+              "season_start": {
+                "enum": [
+                  "march_21_chart",
+                  "march_20_text"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "season_ring"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "operation": {
+            "enum": [
+              "ray_date",
+              "locate_date"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "operation": {
+            "enum": [
+              "locate_cell",
+              "ray_series",
+              "square_bounds"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "column_square"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "lineage_profile": {
+            "const": "odd_square_center_1"
           }
         }
       }
