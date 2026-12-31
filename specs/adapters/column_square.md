@@ -3,7 +3,7 @@
 The plain square, filled upward one column at a time. It shares no formula with the spiral.
 
 - Base witness: GANN-MSMC-WITS, text pp. 390 to 392 and plates pp. 403 to 405 (ADR-0001).
-- `lineage_profile`: `odd_square_center_1`. It makes no difference to the result, but it is part of `chart_id`. Any other profile gives `E_PROFILE_UNSPECIFIED`.
+- `lineage_profile`: `odd_square_center_1`. It makes no difference to the result, but it is part of `chart_id`. Any other profile gives `E_PROFILE_UNSPECIFIED`: this square has no center to start from, so the even spiral says nothing about it.
 - `boundary_params`: exactly `{column_side}`. 9 (default) is the Square of Nine; 19 is the Square of the Circle.
 - Port: none. `input_ports.calendrical` is `null`.
 

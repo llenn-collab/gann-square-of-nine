@@ -12,7 +12,7 @@ entries:
     base_witness: "p. 391 and chart p. 402: one cell in the center, odd squares on the 315 degree line"
     variant_witness: "plates pp. 415, 416, 417: 1 to 4 fill a 2 x 2 center; ring lengths 4, 12, 20 and so on"
     rule_impact: "different cells on every angle"
-    selected_profile: "odd_square_center_1 is the default; even_square_center_4 is the alternate"
+    selected_profile: "odd_square_center_1 is the default; even_square_center_4 is the alternate (ADR-0009)"
 
   - id: AP-003
     subject: "moving a full turn: next cell on the line, or square root plus 2"
@@ -32,8 +32,8 @@ entries:
     subject: "arithmetic slip on the eggs plate, p. 417"
     base_witness: "cells 1 to 180 follow 1500 + 25 per cell, so cell 180 is 6000"
     variant_witness: "cell 181 is written 6125 where the same step gives 6025; the extra 100 is carried through cell 200 (6600)"
-    rule_impact: "none in Run 1; matters if price scaling is specified (GAP-002)"
-    selected_profile: "not applicable yet"
+    rule_impact: "the price of cells 181 to 200 on that plate"
+    selected_profile: "the constant step (CK-15): cell 181 is 6025. Plates pp. 415 and 416 keep one step throughout"
 
   - id: AP-006
     subject: "two charts called Square of Nine"
@@ -55,3 +55,17 @@ entries:
     variant_witness: "pp. 158 and 159, counted from December 22: February 5, March 21, May 6, June 22, August 8, September 23, November 8, December 22. P. 431, as ends of periods: June 20, August 8, September 23"
     rule_impact: "one to three days at six of the eighths"
     selected_profile: "base witness; the variants are not offered as toggles because neither list describes this chart (ADR-0006)"
+
+  - id: AP-009
+    subject: "a date ring that starts at a market low"
+    base_witness: "chart p. 402 and plate p. 415: the year starts on March 21"
+    variant_witness: "plate p. 417, for eggs: the year starts at the low of May 28, 1932, with its own dates at the 16 lines"
+    rule_impact: "every date at the lines"
+    selected_profile: "base witness; no page gives a rule for the variant, so it is not specified"
+
+  - id: AP-010
+    subject: "direction of the even square"
+    base_witness: "plate p. 415: zero on the left, clockwise"
+    variant_witness: "plates pp. 416 and 417: zero on the right, counterclockwise"
+    rule_impact: "grid_x changes sign; ring, step, angle and price stay the same"
+    selected_profile: "clockwise_from_left is the default; counterclockwise_from_right is a toggle (ADR-0009)"

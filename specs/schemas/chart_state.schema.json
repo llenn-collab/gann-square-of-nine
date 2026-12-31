@@ -56,6 +56,9 @@
           },
           "operation": {
             "const": "locate_cell"
+          },
+          "lineage_profile": {
+            "const": "odd_square_center_1"
           }
         }
       },
@@ -168,7 +171,139 @@
             "const": "spiral_square"
           },
           "operation": {
+            "const": "locate_cell"
+          },
+          "lineage_profile": {
+            "const": "even_square_center_4"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "spiral_index",
+              "ring",
+              "ring_length",
+              "ring_step",
+              "grid_x",
+              "grid_y",
+              "ray_index",
+              "ray_class",
+              "angle",
+              "price"
+            ],
+            "properties": {
+              "spiral_index": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "ring": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "ring_length": {
+                "type": "integer",
+                "minimum": 4
+              },
+              "ring_step": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "grid_x": {
+                "type": "integer",
+                "not": {
+                  "const": 0
+                }
+              },
+              "grid_y": {
+                "type": "integer",
+                "not": {
+                  "const": 0
+                }
+              },
+              "ray_index": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 15
+              },
+              "ray_class": {
+                "enum": [
+                  "diagonal",
+                  null
+                ]
+              },
+              "angle": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "num",
+                  "den"
+                ],
+                "properties": {
+                  "num": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "den": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              },
+              "price": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          },
+          "boundary_params": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "chart_layout",
+              "price_base",
+              "price_step"
+            ],
+            "properties": {
+              "chart_layout": {
+                "enum": [
+                  "clockwise_from_left",
+                  "counterclockwise_from_right"
+                ]
+              },
+              "price_base": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "price_step": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "spiral_square"
+          },
+          "operation": {
             "const": "ray_series"
+          },
+          "lineage_profile": {
+            "const": "odd_square_center_1"
           }
         }
       },
@@ -253,6 +388,122 @@
                   0,
                   1
                 ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "spiral_square"
+          },
+          "operation": {
+            "const": "ray_series"
+          },
+          "lineage_profile": {
+            "const": "even_square_center_4"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "ray_index",
+              "ray_class",
+              "angle",
+              "cells"
+            ],
+            "properties": {
+              "ray_index": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+              },
+              "ray_class": {
+                "enum": [
+                  "cardinal",
+                  "diagonal",
+                  "intermediate",
+                  null
+                ]
+              },
+              "angle": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "num",
+                  "den"
+                ],
+                "properties": {
+                  "num": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "den": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              },
+              "cells": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "ring",
+                    "cell_value",
+                    "price"
+                  ],
+                  "properties": {
+                    "ring": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "cell_value": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "price": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "boundary_params": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "chart_layout",
+              "price_base",
+              "price_step"
+            ],
+            "properties": {
+              "chart_layout": {
+                "enum": [
+                  "clockwise_from_left",
+                  "counterclockwise_from_right"
+                ]
+              },
+              "price_base": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "price_step": {
+                "type": "integer",
+                "minimum": 1
               }
             }
           }
@@ -609,6 +860,22 @@
               "ray_series",
               "square_bounds"
             ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "module": {
+            "const": "column_square"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "lineage_profile": {
+            "const": "odd_square_center_1"
           }
         }
       }

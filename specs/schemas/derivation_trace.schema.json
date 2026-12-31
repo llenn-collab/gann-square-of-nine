@@ -45,7 +45,7 @@
           },
           "rule_ref": {
             "type": "string",
-            "pattern": "^(CK|SP|CS|SR)-[0-9]+[a-f]?$"
+            "pattern": "^(CK|SP|CS|SR)-[0-9]+[a-g]?$"
           },
           "table_ref": {
             "type": [

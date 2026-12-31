@@ -10,7 +10,7 @@ sources:
     sha256: null
     printed_page_offset: "PDF page = printed page + 3"
     pages_read: "all 464 PDF pages: i-iii and 1-461. Pages with rules or charts were read; long price records were looked through"
-    pages_not_legible: "p. 402: the day of the month at 157 1/2, 180, 202 1/2 and 337 1/2 degrees"
+    pages_not_legible: "p. 402: the day of the month at 157 1/2, 180, 202 1/2 and 337 1/2 degrees. Settled from other loci and by the owner's reading; see ADR-0006 and ADR-0008"
     loci:
       - {locus: "pp. 65-67, Square of Nine, signed 1931-01-17", used_by: [spiral_square, column_square], note: "second primary witness; AP-007"}
       - {locus: "p. 149, Cardinal Cross and Fixed Cross", used_by: [spiral_square], note: "names for the lines at 90, 180, 270, 360 and at 45, 135, 225, 315"}
@@ -22,7 +22,9 @@ sources:
       - {locus: "p. 402, chart plate, 33 x 33 spiral", used_by: [spiral_square, season_ring]}
       - {locus: "pp. 403-405, chart plates", used_by: [column_square]}
       - {locus: "pp. 409 and 411, circle plates with dates every 15 degrees", used_by: [season_ring], note: "only for the 20 March start; the charts themselves are out of scope"}
-      - {locus: "pp. 415-417, even square plates", used_by: [even_square_center_4]}
+      - {locus: "p. 415, even square, 28 x 28, Master Price and Time Chart", used_by: [spiral_square, season_ring], note: "even_square_center_4; also a second drawing of the season ring"}
+      - {locus: "p. 416, even square, 16 x 16, cotton and eggs", used_by: [spiral_square], note: "even_square_center_4"}
+      - {locus: "p. 417, even square, 14 x 14, eggs", used_by: [spiral_square], note: "even_square_center_4; AP-005 and AP-009"}
       - {locus: "p. 431, season periods, unsigned", used_by: [season_ring]}
       - {locus: "p. 436, Natural Seasonal Time Periods, signed 1955-01-26", used_by: [season_ring]}
     ruled_out:             # looked through in Run 2 and not used, with the reason
@@ -36,7 +38,7 @@ sources:
       - {pages: "214-236", reason: "master time factor; the Square of 20 and the exchange chart, out of scope"}
       - {pages: "237-370", reason: "form reading, price levels, time cycles, market record and volume"}
       - {pages: "371-382, 384-386", reason: "other calculators, out of scope. P. 379 lists squares of whole numbers up to 361, with no price rule"}
-      - {pages: "406-408, 410, 412-414, 418-423", reason: "circle, hexagon and name charts, out of scope"}
+      - {pages: "406-408, 410, 412-414, 418-423", reason: "circle, hexagon and name charts, the exchange chart, and a triangle chart for coffee (p. 414), out of scope"}
       - {pages: "424-430, 432-435, 437-461", reason: "one stock, other time and price rules, puts and calls"}
     not_found: "No page gives the modern square-root price rule, a place for a date between two lines, or an angle for a cell between two lines"
     rights: "may be under copyright; cited by page, short quotations only, no scans committed"
@@ -84,3 +86,15 @@ sources:
     evidence_tier: 3
     role: rejected
     note: "On 2026-12-31 three modern date lists were read (gannzilla.com, optuma.com, genianalysis.com). They give 30 or 45 degree steps, name no page of Gann, and so cannot supply 157 1/2, 202 1/2 or 337 1/2 degrees. Copies at pdfcoffee.com and ytemagazine.com did not load, studylib.net asked for a human check, and scribd.com shows only titles. No sharper copy of the chart was found."
+
+  - source_id: OWNER-DATES
+    title: "Three dates read from chart p. 402 by the project owner"
+    path: "sources/drop_in/square_of_nine_dates.md"
+    evidence_tier: 1
+    role: supporting_reading
+    sha256: "4890276a669daaa9bc9bab3642e72c7509c1e128c62abeb940a89e20f88cc7cb"
+    bytes: 1821
+    ingested: "2026-12-31, RUN-003"
+    unicode_form: "NFC"
+    script_confusion_check: "digits compared with the watchlist against pp. 402 and 415; result in adr/0008-three-season-dates.md"
+    note: "a reading of the base witness, not a second copy of it"
