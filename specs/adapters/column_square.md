@@ -32,7 +32,9 @@ Provenance: text p. 390 (81, 162), p. 391 (243, 324, 486, 729). VERIFIED_PRIMARY
 The list is empty when no line passes.
 Provenance: plate p. 403 shows the two diagonals only. Text p. 392 says that at 181 the lines from the four corners and from East, West, North and South meet, which gives four lines for side 19. VERIFIED_PRIMARY.
 
-NOTE: plate p. 405 also carries slanting lines that join the middles of the sides. They are not specified yet (GAP-007).
+A line passes through a cell when it goes through the center of the cell (ADR-0007).
+
+NOTE: plate p. 405 also carries four slanting lines that join the middles of the sides. They run between cells and through no cell center, so no cell is on them.
 
 ## CS-4 Range (NORMATIVE)
 Run CK-7. The lowest value is 1. For side 9 the highest is 9007199254740991. For side 19 the highest is 361, because Gann draws one such square and says that 361 begins the next circle. `square_number` must be at least 1, must be 1 for side 19, and for side 9 must not make `last_value` exceed 9007199254740991; otherwise `E_VALUE_RANGE`.

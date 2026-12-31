@@ -75,14 +75,21 @@ terms:
   - {id: confidence, source_term: null, meaning: "how well a row is supported"}
   - {id: VERIFIED_PRIMARY, source_term: null, meaning: "read at the primary source"}
   - {id: PROVISIONAL, source_term: null, meaning: "not settled"}
-  - {id: season_dates, source_term: null, meaning: "table of dates and hours, not yet used"}
-  - {id: chart_month_day, source_term: null, meaning: "date printed on the chart"}
-  - {id: chart_month, source_term: null, meaning: "month printed on the chart"}
+  - {id: season_dates, source_term: null, meaning: "table of the dates at the lines"}
+  - {id: season_hours, source_term: null, meaning: "table of the hours at the lines"}
+  - {id: season_start, source_term: "Spring season begins", meaning: "which printed first day of the year is used"}
+  - {id: march_21_chart, source_term: "March 21", meaning: "start of the year on chart p. 402 and in the lists on pp. 387 and 431"}
+  - {id: march_20_text, source_term: "March 20", meaning: "start of the year in the list on p. 436"}
+  - {id: month, source_term: null, meaning: "month printed at a line, two digits"}
+  - {id: month_day, source_term: null, meaning: "month and day, MM-DD, with no year"}
+  - {id: ray_date, source_term: null, meaning: "operation: date and hour at a line"}
+  - {id: locate_date, source_term: null, meaning: "operation: find the line of a date"}
   - {id: chart_hour, source_term: null, meaning: "hour printed on the chart, 24-hour clock"}
-  - {id: text_month_day, source_term: null, meaning: "date given in the 1955 text"}
   - {id: error_code, source_term: null, meaning: "the only output when an input check fails"}
   - {id: E_PROFILE_UNSPECIFIED, source_term: null, meaning: "profile not specified yet"}
   - {id: E_NOT_INTEGER, source_term: null, meaning: "number is not whole"}
   - {id: E_VALUE_RANGE, source_term: null, meaning: "number outside the chart"}
   - {id: E_RING_RANGE, source_term: null, meaning: "ring range is not valid"}
   - {id: E_RAY_RANGE, source_term: null, meaning: "no such line"}
+  - {id: E_DATE_INVALID, source_term: null, meaning: "no date given, or no such day"}
+  - {id: E_DATE_UNREAD, source_term: null, meaning: "the day printed on the chart has not been read yet"}

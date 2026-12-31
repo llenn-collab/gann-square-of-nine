@@ -1,182 +1,246 @@
 {
   "table_id": "season_dates",
-  "note": "Not normative yet (GAP-003). null in chart_month_day means the day could not be read on this copy.",
+  "note": "month_day is null where the day could not be read (GAP-003). march_20_text has rows for the eighths of the year only, because p. 436 lists no others.",
   "rows": [
     {
+      "season_start": "march_21_chart",
       "ray_index": 0,
-      "chart_month_day": "03-21",
-      "chart_month": "03",
-      "chart_hour": "06:00",
-      "text_month_day": "03-20",
+      "month": "03",
+      "month_day": "03-21",
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402; text p. 436",
+      "locus": "chart p. 402; text pp. 387 and 431",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 1,
-      "chart_month_day": "04-12",
-      "chart_month": "04",
-      "chart_hour": "07:30",
-      "text_month_day": null,
+      "month": "04",
+      "month_day": "04-12",
       "source_id": "GANN-MSMC-WITS",
       "locus": "chart p. 402",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 2,
-      "chart_month_day": "05-05",
-      "chart_month": "05",
-      "chart_hour": "09:00",
-      "text_month_day": "05-05",
+      "month": "05",
+      "month_day": "05-05",
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402; text p. 436",
+      "locus": "chart p. 402; text p. 387",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 3,
-      "chart_month_day": "05-27",
-      "chart_month": "05",
-      "chart_hour": "10:30",
-      "text_month_day": null,
+      "month": "05",
+      "month_day": "05-27",
       "source_id": "GANN-MSMC-WITS",
       "locus": "chart p. 402",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 4,
-      "chart_month_day": "06-21",
-      "chart_month": "06",
-      "chart_hour": "12:00",
-      "text_month_day": "06-21",
+      "month": "06",
+      "month_day": "06-21",
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402; text p. 436",
+      "locus": "chart p. 402; text p. 387",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 5,
-      "chart_month_day": "07-14",
-      "chart_month": "07",
-      "chart_hour": "13:30",
-      "text_month_day": null,
+      "month": "07",
+      "month_day": "07-14",
       "source_id": "GANN-MSMC-WITS",
       "locus": "chart p. 402",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 6,
-      "chart_month_day": "08-05",
-      "chart_month": "08",
-      "chart_hour": "15:00",
-      "text_month_day": "08-05",
+      "month": "08",
+      "month_day": "08-05",
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402; text p. 436",
+      "locus": "chart p. 402; text p. 387",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 7,
-      "chart_month_day": null,
-      "chart_month": "08",
-      "chart_hour": "16:30",
-      "text_month_day": null,
+      "month": "08",
+      "month_day": null,
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402",
+      "locus": "chart p. 402, day not legible",
       "evidence_tier": 1,
       "confidence": "PROVISIONAL"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 8,
-      "chart_month_day": null,
-      "chart_month": "09",
-      "chart_hour": "18:00",
-      "text_month_day": "09-22",
+      "month": "09",
+      "month_day": "09-22",
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402; text p. 436",
+      "locus": "text p. 387; the day on chart p. 402 is not legible",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 9,
-      "chart_month_day": null,
-      "chart_month": "10",
-      "chart_hour": "19:30",
-      "text_month_day": null,
+      "month": "10",
+      "month_day": null,
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402",
+      "locus": "chart p. 402, day not legible",
       "evidence_tier": 1,
       "confidence": "PROVISIONAL"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 10,
-      "chart_month_day": "11-08",
-      "chart_month": "11",
-      "chart_hour": "21:00",
-      "text_month_day": "11-08",
+      "month": "11",
+      "month_day": "11-08",
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402; text p. 436",
+      "locus": "chart p. 402; text p. 387",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 11,
-      "chart_month_day": "11-30",
-      "chart_month": "11",
-      "chart_hour": "22:30",
-      "text_month_day": null,
+      "month": "11",
+      "month_day": "11-30",
       "source_id": "GANN-MSMC-WITS",
       "locus": "chart p. 402",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 12,
-      "chart_month_day": "12-21",
-      "chart_month": "12",
-      "chart_hour": "00:00",
-      "text_month_day": "12-21",
+      "month": "12",
+      "month_day": "12-21",
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402; text p. 436",
+      "locus": "chart p. 402; text p. 387",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 13,
-      "chart_month_day": "01-13",
-      "chart_month": "01",
-      "chart_hour": "01:30",
-      "text_month_day": null,
+      "month": "01",
+      "month_day": "01-13",
       "source_id": "GANN-MSMC-WITS",
       "locus": "chart p. 402",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
     },
     {
+      "season_start": "march_21_chart",
       "ray_index": 14,
-      "chart_month_day": "02-04",
-      "chart_month": "02",
-      "chart_hour": "03:00",
-      "text_month_day": "02-04",
+      "month": "02",
+      "month_day": "02-04",
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402; text p. 436",
+      "locus": "chart p. 402; text p. 387",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "season_start": "march_21_chart",
+      "ray_index": 15,
+      "month": "02",
+      "month_day": null,
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402, day not legible",
       "evidence_tier": 1,
       "confidence": "PROVISIONAL"
     },
     {
-      "ray_index": 15,
-      "chart_month_day": null,
-      "chart_month": "02",
-      "chart_hour": "04:30",
-      "text_month_day": null,
+      "season_start": "march_20_text",
+      "ray_index": 0,
+      "month": "03",
+      "month_day": "03-20",
       "source_id": "GANN-MSMC-WITS",
-      "locus": "chart p. 402",
+      "locus": "text p. 436",
       "evidence_tier": 1,
-      "confidence": "PROVISIONAL"
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "season_start": "march_20_text",
+      "ray_index": 2,
+      "month": "05",
+      "month_day": "05-05",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "text p. 436",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "season_start": "march_20_text",
+      "ray_index": 4,
+      "month": "06",
+      "month_day": "06-21",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "text p. 436",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "season_start": "march_20_text",
+      "ray_index": 6,
+      "month": "08",
+      "month_day": "08-05",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "text p. 436",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "season_start": "march_20_text",
+      "ray_index": 8,
+      "month": "09",
+      "month_day": "09-22",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "text p. 436",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "season_start": "march_20_text",
+      "ray_index": 10,
+      "month": "11",
+      "month_day": "11-08",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "text p. 436",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "season_start": "march_20_text",
+      "ray_index": 12,
+      "month": "12",
+      "month_day": "12-21",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "text p. 436",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "season_start": "march_20_text",
+      "ray_index": 14,
+      "month": "02",
+      "month_day": "02-04",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "text p. 436",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
     }
   ]
 }

@@ -9,7 +9,7 @@ This is the routing page. Read only the slice you need.
 | Spiral formulas, angle lines, input checks | `specs/core_kernel.md` |
 | Spiral operations | `specs/adapters/spiral_square.md` |
 | Column squares | `specs/adapters/column_square.md` |
-| Dates round the chart (not ready) | `specs/adapters/season_ring.md` |
+| Dates and hours round the chart (three dates missing) | `specs/adapters/season_ring.md` |
 | Lookup tables | `specs/tables/` |
 | Output shapes | `specs/schemas/` |
 | Where sources disagree | `specs/apparatus.yaml` |
@@ -25,5 +25,7 @@ This is the routing page. Read only the slice you need.
 4. Check every line of `tests/invariants.yaml`.
 
 `branches` names the rule branches a vector covers. `CS-3none` means that no line passes through the cell.
+
+Two branches are temporary: `SR-1c` and `SR-2b` answer `E_DATE_UNREAD` for the dates that are still missing. Their vectors (SEASON-033 and SEASON-034) will change when GAP-003 closes.
 
 No code is kept in this repository. Scripts used during a run are thrown away.

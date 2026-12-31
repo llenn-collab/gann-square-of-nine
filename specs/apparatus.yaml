@@ -23,10 +23,10 @@ entries:
 
   - id: AP-004
     subject: "start of the season ring"
-    base_witness: "chart p. 402: March 21 at 0 degrees"
-    variant_witness: "text p. 436 (1955): March 20"
-    rule_impact: "the date at 0 degrees; six other eighth-of-a-year dates agree, and the September day on the chart could not be read"
-    selected_profile: "open (GAP-003)"
+    base_witness: "chart p. 402: March 21 at 0 degrees; the same in the lists on p. 387 (signed, 1955) and p. 431"
+    variant_witness: "list p. 436 (signed, 1955) and circle plates pp. 409 and 411: March 20"
+    rule_impact: "the date at 0 degrees; the other seven eighths of the year agree between pp. 387 and 436"
+    selected_profile: "march_21_chart is the default; march_20_text is a toggle (ADR-0006)"
 
   - id: AP-005
     subject: "arithmetic slip on the eggs plate, p. 417"
@@ -41,3 +41,17 @@ entries:
     variant_witness: "plate p. 403, titled Square of Nine: a 9 x 9 square filled by columns"
     rule_impact: "the same number has two unrelated places"
     selected_profile: "separate modules, spiral_square and column_square (ADR-0003)"
+
+  - id: AP-007
+    subject: "three numbers in the earlier print of the Square of Nine lesson"
+    base_witness: "pp. 391 and 392: the 45 degree list has 73, the list from 8 ends at 352, the grand center is 181"
+    variant_witness: "pp. 65 to 67 (signed, 17 January 1931): 75, 353 and 191 in the same places"
+    rule_impact: "none: plates pp. 402 and 405 show 73, 352 and 181, and the other numbers in each list lead to them. All other numbers agree"
+    selected_profile: "base witness"
+
+  - id: AP-008
+    subject: "other lists of season dates"
+    base_witness: "p. 387: May 5, June 21, August 5, September 22, November 8, December 21, February 4"
+    variant_witness: "pp. 158 and 159, counted from December 22: February 5, March 21, May 6, June 22, August 8, September 23, November 8, December 22. P. 431, as ends of periods: June 20, August 8, September 23"
+    rule_impact: "one to three days at six of the eighths"
+    selected_profile: "base witness; the variants are not offered as toggles because neither list describes this chart (ADR-0006)"

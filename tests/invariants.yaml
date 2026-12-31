@@ -12,3 +12,6 @@ invariants:
   - {id: INV-09, module: column_square, rule_ref: CS-1, statement: "In each square every column and row pair is used exactly once."}
   - {id: INV-10, module: column_square, rule_ref: CS-1, statement: "cell_value = (square_number - 1) * s*s + (column - 1) * s + row."}
   - {id: INV-11, module: column_square, rule_ref: CS-3, statement: "Each line of a square passes through exactly s cells."}
+  - {id: INV-12, module: season_ring, rule_ref: SR-3, statement: "Each line is 90 minutes later than the one before it, and line 0 is 90 minutes later than line 15."}
+  - {id: INV-13, module: season_ring, rule_ref: SR-2, statement: "For every line that has a date, locate_date on that date gives the line back, under the same season_start."}
+  - {id: INV-14, module: season_ring, rule_ref: SR-1, statement: "Going round from line 0, the dates that are given run forward through one year and none repeats."}

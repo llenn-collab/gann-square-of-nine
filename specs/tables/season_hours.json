@@ -1,0 +1,134 @@
+{
+  "table_id": "season_hours",
+  "note": "24-hour clock. The chart prints 6 AM at line 0, noon at line 4 and midnight at line 12.",
+  "rows": [
+    {
+      "ray_index": 0,
+      "chart_hour": "06:00",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 1,
+      "chart_hour": "07:30",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 2,
+      "chart_hour": "09:00",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 3,
+      "chart_hour": "10:30",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 4,
+      "chart_hour": "12:00",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402; text p. 383",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 5,
+      "chart_hour": "13:30",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 6,
+      "chart_hour": "15:00",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 7,
+      "chart_hour": "16:30",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 8,
+      "chart_hour": "18:00",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 9,
+      "chart_hour": "19:30",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 10,
+      "chart_hour": "21:00",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 11,
+      "chart_hour": "22:30",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 12,
+      "chart_hour": "00:00",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402; text p. 383",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 13,
+      "chart_hour": "01:30",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 14,
+      "chart_hour": "03:00",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    },
+    {
+      "ray_index": 15,
+      "chart_hour": "04:30",
+      "source_id": "GANN-MSMC-WITS",
+      "locus": "chart p. 402",
+      "evidence_tier": 1,
+      "confidence": "VERIFIED_PRIMARY"
+    }
+  ]
+}

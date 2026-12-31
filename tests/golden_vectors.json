@@ -3470,6 +3470,1876 @@
     "expected_origin": "hand_derivation",
     "origin_ref": "CS-4; one above the limit"
    }
+  },
+  {
+   "vector_id": "COLUMN-025",
+   "description": "A slanting line on plate p. 405 runs beside this cell, not through its center",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "column_side": 19
+   },
+   "inputs": {
+    "module": "column_square",
+    "operation": "locate_cell",
+    "cell_value": 208,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:4bcd2629b7cedd92902b69e174a33314dc2690f2af0ea1aa95fec383e645f5fb",
+   "branches": [
+    "CS-1",
+    "CS-3none"
+   ],
+   "expected": {
+    "square_number": {
+     "value": 1,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "column": {
+     "value": 11,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "row": {
+     "value": 18,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS p. 392 and plate p. 405"
+    },
+    "line_ids": {
+     "value": [],
+     "expected_origin": "hand_derivation",
+     "origin_ref": "18+11=29, not 20; row and column are not 10 (CS-3, ADR-0007)"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-001",
+   "description": "Date and hour at 0 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 0,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:0a9623a06cf6ffe6922baafd01aa25383c37b64e9c680f191855b89fac95f402",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 0,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 0"
+    },
+    "angle": {
+     "value": {
+      "num": 0,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "03-21",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402 and list p. 387"
+    },
+    "chart_hour": {
+     "value": "06:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-002",
+   "description": "Date and hour at 22.5 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 1,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:ed49a7b5c7f0426516bf79620ed5ba8548fa14a6339a67ab0eeb79d9dea06370",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 1,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 1"
+    },
+    "angle": {
+     "value": {
+      "num": 45,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "04-12",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    },
+    "chart_hour": {
+     "value": "07:30",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-003",
+   "description": "Date and hour at 45 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 2,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:271e5be8d432aa99a24f47c2a1c75d8bf633927689b5d138bddaf97f1feb1240",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 2,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 2"
+    },
+    "angle": {
+     "value": {
+      "num": 45,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "05-05",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402 and list p. 387"
+    },
+    "chart_hour": {
+     "value": "09:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-004",
+   "description": "Date and hour at 67.5 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 3,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:f20e73c6439eb3c5e8e3b07f066d63fb99a8639f531098545433cdb69e20b1e5",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 3,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 3"
+    },
+    "angle": {
+     "value": {
+      "num": 135,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "05-27",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    },
+    "chart_hour": {
+     "value": "10:30",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-005",
+   "description": "Date and hour at 90 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 4,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:8984c055269cd724e40017e70e0d93bf879cfb443dc4a02dbe8088ee5b49243e",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 4,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 4"
+    },
+    "angle": {
+     "value": {
+      "num": 90,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "06-21",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402 and list p. 387"
+    },
+    "chart_hour": {
+     "value": "12:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-006",
+   "description": "Date and hour at 112.5 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 5,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:c8f0cab9077f7c09ddaacd93d57af85894e7c352420e5a105eccd9300dfecda7",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 5,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 5"
+    },
+    "angle": {
+     "value": {
+      "num": 225,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "07-14",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    },
+    "chart_hour": {
+     "value": "13:30",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-007",
+   "description": "Date and hour at 135 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 6,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:d3c902bcefd92fbfc6ee42e6971d194fa2dc109d3fdb2b74968d8b94e749bf93",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 6,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 6"
+    },
+    "angle": {
+     "value": {
+      "num": 135,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "08-05",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402 and list p. 387"
+    },
+    "chart_hour": {
+     "value": "15:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-008",
+   "description": "Date and hour at 180 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 8,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:32f6bb0ebaa6d520227b10efec045906238ab06e5b2447d9e18f8a4dad23e0fe",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 8,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 8"
+    },
+    "angle": {
+     "value": {
+      "num": 180,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "09-22",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 387"
+    },
+    "chart_hour": {
+     "value": "18:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-009",
+   "description": "Date and hour at 225 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 10,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:1b3b54c2c1bd99d60b27359f50590a112e1055c39445fba0a8817dd419b6cb53",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 10,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 10"
+    },
+    "angle": {
+     "value": {
+      "num": 225,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "11-08",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402 and list p. 387"
+    },
+    "chart_hour": {
+     "value": "21:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-010",
+   "description": "Date and hour at 247.5 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 11,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:ca68af611087fcafb28395a17aab4279c53d9588e3e3479c8b3c23b444136950",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 11,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 11"
+    },
+    "angle": {
+     "value": {
+      "num": 495,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "11-30",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    },
+    "chart_hour": {
+     "value": "22:30",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-011",
+   "description": "Date and hour at 270 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 12,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:ea017c7e5048660e1c2703dd0ccaf70f9fbb1910e56ee5f7bbcbcc99b331ee2b",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 12,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 12"
+    },
+    "angle": {
+     "value": {
+      "num": 270,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "12-21",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402 and list p. 387"
+    },
+    "chart_hour": {
+     "value": "00:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-012",
+   "description": "Date and hour at 292.5 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 13,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:30bd19da753573a6e8d1ddc93029697a2c02d468524d2000f043e58024c6b545",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 13,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 13"
+    },
+    "angle": {
+     "value": {
+      "num": 585,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "01-13",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    },
+    "chart_hour": {
+     "value": "01:30",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-013",
+   "description": "Date and hour at 315 degrees",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 14,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:8408bc53a733a38c3734057dbfe00e36daa4a7431bbb7ce4b38b298eba3e2c60",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 14,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 14"
+    },
+    "angle": {
+     "value": {
+      "num": 315,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "02-04",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402 and list p. 387"
+    },
+    "chart_hour": {
+     "value": "03:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-014",
+   "description": "Date and hour at 0 degrees, year starting on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 0,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:d667397c8b9f75f5974bc1fcc49b8b86d5297cca1f1463ca8d5cfba78319a707",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 0,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 0"
+    },
+    "angle": {
+     "value": {
+      "num": 0,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "03-20",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 436"
+    },
+    "chart_hour": {
+     "value": "06:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-015",
+   "description": "Date and hour at 45 degrees, year starting on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 2,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:cc485981ca35ba6edcf47c71109a68d0d28a4b64889a0006d1f6e3e5e1319a15",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 2,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 2"
+    },
+    "angle": {
+     "value": {
+      "num": 45,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "05-05",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 436"
+    },
+    "chart_hour": {
+     "value": "09:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-016",
+   "description": "Date and hour at 90 degrees, year starting on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 4,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:06a4a1707e593ed7357d94c243ac22eabefc1e4d189ab3164e2bbf40f0041dd0",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 4,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 4"
+    },
+    "angle": {
+     "value": {
+      "num": 90,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "06-21",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 436"
+    },
+    "chart_hour": {
+     "value": "12:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-017",
+   "description": "Date and hour at 135 degrees, year starting on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 6,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:109edcaffa46d5895651b6e4f7e17f0ee7b6b14dbe3d3c6f24afe63eb6f3b03a",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 6,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 6"
+    },
+    "angle": {
+     "value": {
+      "num": 135,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "08-05",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 436"
+    },
+    "chart_hour": {
+     "value": "15:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-018",
+   "description": "Date and hour at 180 degrees, year starting on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 8,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:8d4c84f4f13e841034555c4f91e0df1d68da7b8436ff73adaf9490fb93fec409",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 8,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 8"
+    },
+    "angle": {
+     "value": {
+      "num": 180,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "09-22",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 436"
+    },
+    "chart_hour": {
+     "value": "18:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-019",
+   "description": "Date and hour at 225 degrees, year starting on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 10,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:6d2a03a99c5ae58a29efc67e7a20499287402d2bba1217cf8f29b64e6841c88f",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 10,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 10"
+    },
+    "angle": {
+     "value": {
+      "num": 225,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "11-08",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 436"
+    },
+    "chart_hour": {
+     "value": "21:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-020",
+   "description": "Date and hour at 270 degrees, year starting on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 12,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:573b249265a59e579b5b3b2bfac50cd7233027b869d3bd1c25a29761e500a6ff",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 12,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 12"
+    },
+    "angle": {
+     "value": {
+      "num": 270,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "12-21",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 436"
+    },
+    "chart_hour": {
+     "value": "00:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-021",
+   "description": "Date and hour at 315 degrees, year starting on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 14,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:5d4dfc513ebc1e015ab0f255b0872aba66ba0f9df08a4362a58202e2d120460d",
+   "branches": [
+    "SR-1a",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 14,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 14"
+    },
+    "angle": {
+     "value": {
+      "num": 315,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": "02-04",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 436"
+    },
+    "chart_hour": {
+     "value": "03:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-022",
+   "description": "No date is listed at 157.5 degrees when the year starts on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 7,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:d6b2ac333ced795100bd0a936ca6cab2ae1f3042cea85f4c75964cb584f7f789",
+   "branches": [
+    "SR-1b",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 7,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 7"
+    },
+    "angle": {
+     "value": {
+      "num": 315,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "SR-1b; the list on p. 436 has eighths of the year only"
+    },
+    "chart_hour": {
+     "value": "16:30",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-023",
+   "description": "No date is listed at 202.5 degrees when the year starts on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 9,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:2aa5c97f9084073e983591d520babe7521fd5519a84f39e450ef9222652b40b0",
+   "branches": [
+    "SR-1b",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 9,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 9"
+    },
+    "angle": {
+     "value": {
+      "num": 405,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "SR-1b; the list on p. 436 has eighths of the year only"
+    },
+    "chart_hour": {
+     "value": "19:30",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-024",
+   "description": "No date is listed at 337.5 degrees when the year starts on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 15,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:865a56767cde8a5bd210a2807d608c9ce13095f812d01caf91cfd2b1e2cda778",
+   "branches": [
+    "SR-1b",
+    "SR-3"
+   ],
+   "expected": {
+    "ray_index": {
+     "value": 15,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the input"
+    },
+    "ray_class": {
+     "value": "intermediate",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 15"
+    },
+    "angle": {
+     "value": {
+      "num": 675,
+      "den": 2
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "month_day": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "SR-1b; the list on p. 436 has eighths of the year only"
+    },
+    "chart_hour": {
+     "value": "04:30",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-025",
+   "description": "21 March opens the year of the chart",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "03-21"
+     }
+    }
+   },
+   "chart_id": "sha256:e12cd7cf77f1a106da00b89d56a5089f94328b8a1136c91b1dce1656ab323e03",
+   "branches": [
+    "SR-2a",
+    "SR-3"
+   ],
+   "expected": {
+    "month_day": {
+     "value": "03-21",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the port"
+    },
+    "ray_index": {
+     "value": 0,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402 and list p. 387"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 0"
+    },
+    "angle": {
+     "value": {
+      "num": 0,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "chart_hour": {
+     "value": "06:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-026",
+   "description": "21 March is on no line when the year starts on 20 March",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "03-21"
+     }
+    }
+   },
+   "chart_id": "sha256:f2ab5da7a174652c8b7a961d561042d24017f05fd006e2b7ab76a94263e8206e",
+   "branches": [
+    "SR-2c"
+   ],
+   "expected": {
+    "month_day": {
+     "value": "03-21",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the port"
+    },
+    "ray_index": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "p. 436 lists 20 March and no other date in March"
+    },
+    "ray_class": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "p. 436 lists 20 March and no other date in March"
+    },
+    "angle": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "p. 436 lists 20 March and no other date in March"
+    },
+    "chart_hour": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "p. 436 lists 20 March and no other date in March"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-027",
+   "description": "20 March opens the year of the 1955 list",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "03-20"
+     }
+    }
+   },
+   "chart_id": "sha256:ccd6d3e11f51f402ee6f3b53c0e9fd709b14d3eff60584a437b3f1d6efb6229b",
+   "branches": [
+    "SR-2a",
+    "SR-3"
+   ],
+   "expected": {
+    "month_day": {
+     "value": "03-20",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the port"
+    },
+    "ray_index": {
+     "value": 0,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 436"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 0"
+    },
+    "angle": {
+     "value": {
+      "num": 0,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "chart_hour": {
+     "value": "06:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-028",
+   "description": "20 March is the last day of the chart's year and on no line",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "03-20"
+     }
+    }
+   },
+   "chart_id": "sha256:256512be1f62d1bc484c3df831db651c17b03561887a16f4b1d46c473a2bcd28",
+   "branches": [
+    "SR-2c"
+   ],
+   "expected": {
+    "month_day": {
+     "value": "03-20",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the port"
+    },
+    "ray_index": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "no row for 20 March; the only March row is 21 March"
+    },
+    "ray_class": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "no row for 20 March; the only March row is 21 March"
+    },
+    "angle": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "no row for 20 March; the only March row is 21 March"
+    },
+    "chart_hour": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "no row for 20 March; the only March row is 21 March"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-029",
+   "description": "Autumn, half of the year",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "09-22"
+     }
+    }
+   },
+   "chart_id": "sha256:c108f311c5206c7d21adeff9109888b7d5e759a506f1fa5e1ad0d85334a38629",
+   "branches": [
+    "SR-2a",
+    "SR-3"
+   ],
+   "expected": {
+    "month_day": {
+     "value": "09-22",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the port"
+    },
+    "ray_index": {
+     "value": 8,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS list p. 387: 1/2 of the year"
+    },
+    "ray_class": {
+     "value": "cardinal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 8"
+    },
+    "angle": {
+     "value": {
+      "num": 180,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "chart_hour": {
+     "value": "18:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-030",
+   "description": "5 August is found although another August day is missing",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "08-05"
+     }
+    }
+   },
+   "chart_id": "sha256:8fd959180629e1b8e8f67f90a8384add900a93c7348035695f7e415ed6a1af59",
+   "branches": [
+    "SR-2a",
+    "SR-3"
+   ],
+   "expected": {
+    "month_day": {
+     "value": "08-05",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the port"
+    },
+    "ray_index": {
+     "value": 6,
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402 and list p. 387"
+    },
+    "ray_class": {
+     "value": "diagonal",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "specs/tables/rays.json row 6"
+    },
+    "angle": {
+     "value": {
+      "num": 135,
+      "den": 1
+     },
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402, label on the line"
+    },
+    "chart_hour": {
+     "value": "15:00",
+     "expected_origin": "primary_text",
+     "origin_ref": "GANN-MSMC-WITS chart p. 402"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-031",
+   "description": "1 June lies between two lines",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "06-01"
+     }
+    }
+   },
+   "chart_id": "sha256:c7b247bb8b8e349177e98e4bbfc6a3cc509aa708a36a638264ac8f36d2ee7b4b",
+   "branches": [
+    "SR-2c"
+   ],
+   "expected": {
+    "month_day": {
+     "value": "06-01",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the port"
+    },
+    "ray_index": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "the only June row is 21 June"
+    },
+    "ray_class": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "the only June row is 21 June"
+    },
+    "angle": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "the only June row is 21 June"
+    },
+    "chart_hour": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "the only June row is 21 June"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-032",
+   "description": "29 February is a real day, on no line",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_20_text"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "02-29"
+     }
+    }
+   },
+   "chart_id": "sha256:a8cb84c62a0d1a801ced59cda3943116c928cd3859145db38a910da864169dd9",
+   "branches": [
+    "SR-2c"
+   ],
+   "expected": {
+    "month_day": {
+     "value": "02-29",
+     "expected_origin": "hand_derivation",
+     "origin_ref": "copied from the port"
+    },
+    "ray_index": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "the only February row is 4 February"
+    },
+    "ray_class": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "the only February row is 4 February"
+    },
+    "angle": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "the only February row is 4 February"
+    },
+    "chart_hour": {
+     "value": null,
+     "expected_origin": "hand_derivation",
+     "origin_ref": "the only February row is 4 February"
+    }
+   }
+  },
+  {
+   "vector_id": "SEASON-033",
+   "description": "The day at 157.5 degrees has not been read",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 7,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:ae76b755184c9993ccb6e79591e1a7e1743dfe42550017f7047bf82814c9db4a",
+   "branches": [
+    "SR-1c"
+   ],
+   "expected_error": {
+    "value": "E_DATE_UNREAD",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "SR-1c; row 7 has no day"
+   }
+  },
+  {
+   "vector_id": "SEASON-034",
+   "description": "28 August could be the missing August date",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "08-28"
+     }
+    }
+   },
+   "chart_id": "sha256:e621629d65f1b8d8ea3802ec503ecd46dff75f71614d41c0ac0a37d58f78c13c",
+   "branches": [
+    "SR-2b"
+   ],
+   "expected_error": {
+    "value": "E_DATE_UNREAD",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "SR-2b; row 7 is in August and has no day"
+   }
+  },
+  {
+   "vector_id": "SEASON-035",
+   "description": "There is no 30 February",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "02-30"
+     }
+    }
+   },
+   "chart_id": "sha256:a7eb8198b5e364a5fd003c3ade2836dee38d5ae5291492b7ac16594c88d4998d",
+   "branches": [
+    "SR-2.2"
+   ],
+   "expected_error": {
+    "value": "E_DATE_INVALID",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "SR-2 check 2"
+   }
+  },
+  {
+   "vector_id": "SEASON-036",
+   "description": "A date must be written MM-DD",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "5-5"
+     }
+    }
+   },
+   "chart_id": "sha256:021b606d13d5a56977687e935ef3465092af0cdec9e56de991dc11acbe9f47df",
+   "branches": [
+    "SR-2.2"
+   ],
+   "expected_error": {
+    "value": "E_DATE_INVALID",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "SR-2 check 2"
+   }
+  },
+  {
+   "vector_id": "SEASON-037",
+   "description": "No date given",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:425ca315c362e178c67bfe6196d130e75bad8157ab7dabce76a7c7ad06117eb5",
+   "branches": [
+    "SR-2.2"
+   ],
+   "expected_error": {
+    "value": "E_DATE_INVALID",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "SR-2 check 2"
+   }
+  },
+  {
+   "vector_id": "SEASON-038",
+   "description": "There is no line 16",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 16,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:a2e16b8f20c4eccb27da26096fb117ae517748a5759266f81db341609b8c92c0",
+   "branches": [
+    "CK-7.5"
+   ],
+   "expected_error": {
+    "value": "E_RAY_RANGE",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 5; lines are 0 to 15"
+   }
+  },
+  {
+   "vector_id": "SEASON-039",
+   "description": "A fraction is rejected",
+   "lineage_profile": "odd_square_center_1",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "ray_date",
+    "ray_index": 2.5,
+    "input_ports": {
+     "calendrical": null
+    }
+   },
+   "chart_id": "sha256:1aae0d2037cdeb78eae00ae04e189d20619e89c4fd71524b1a3aa307cfed7ff6",
+   "branches": [
+    "CK-7.2"
+   ],
+   "expected_error": {
+    "value": "E_NOT_INTEGER",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 2"
+   }
+  },
+  {
+   "vector_id": "SEASON-040",
+   "description": "The unspecified profile is rejected",
+   "lineage_profile": "even_square_center_4",
+   "boundary_params": {
+    "season_start": "march_21_chart"
+   },
+   "inputs": {
+    "module": "season_ring",
+    "operation": "locate_date",
+    "input_ports": {
+     "calendrical": {
+      "month_day": "05-05"
+     }
+    }
+   },
+   "chart_id": "sha256:94dfa7722a77a1f263e04cf431303897b76976e60785a72e8188c7b4edc942a2",
+   "branches": [
+    "CK-7.1"
+   ],
+   "expected_error": {
+    "value": "E_PROFILE_UNSPECIFIED",
+    "expected_origin": "hand_derivation",
+    "origin_ref": "CK-7 check 1"
+   }
   }
  ]
 }

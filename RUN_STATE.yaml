@@ -1,8 +1,17 @@
 run_state_version: "1.0"
-status: ACTIVE
-last_run_id: "RUN-001"
+status: PAUSED_NEEDS_SOURCE
+last_run_id: "RUN-002"
 last_run_date: "2026-12-31"
-active_blocker: null
+active_blocker:
+  kind: "lookup_table_rows"
+  gap_id: GAP-003
+  module: season_ring
+  missing: "month_day at ray_index 7, 9 and 15 in specs/tables/season_dates.json, season_start march_21_chart"
+  source: "W. D. Gann, Master Charts, 33 x 33 spiral chart; GANN-MSMC-WITS printed p. 402 (PDF p. 405), or any sharper copy"
+  drop_in_path: "sources/drop_in/square_of_nine_dates.md"
+  cleared: false
+  unblocking_card: "GAP_REGISTER.md"
+  resume_requires: "a non-empty file at drop_in_path AND clearance"
 active_deviation_memo: null
 locked_baselines:
   spiral_square: {source_id: GANN-MSMC-WITS, adr: "0001"}
@@ -18,17 +27,17 @@ min_primary_vectors:              # proposed in Run 1, ADR-0004
   season_ring: 8
 retry_counts: {}
 metrics:
-  vectors_total: 61
-  vectors_passing: 61
-  primary_vectors: {spiral_square: 30, column_square: 17, season_ring: 0}
-  expected_origin_counts: {primary_text: 137, hand_derivation: 123, oracle: 0}
-  invariants_passing: "11 of 11"
-  specified_rule_branches_covered: "24 of 24"
-  lookup_rows_covered: "22 of 22 normative rows; 16 season_dates rows are PROVISIONAL and not covered"
-  output_affecting_provisional: 16
-  output_affecting_blocked_external: 0
+  vectors_total: 102
+  vectors_passing: 102
+  primary_vectors: {spiral_square: 30, column_square: 18, season_ring: 28}
+  expected_origin_counts: {primary_text: 221, hand_derivation: 211, oracle: 0}
+  invariants_passing: "14 of 14"
+  specified_rule_branches_covered: "32 of 32"
+  lookup_rows_covered: "59 of 62; the other 3 are the unread dates"
+  output_affecting_provisional: 3
+  output_affecting_blocked_external: 3    # the same three rows
 exit_gate:
   passed: false
-  failing_conditions: [1, 2, 3, 5, 6]
-  reason: "season_ring and the even_square_center_4 profile are not specified; GAP-007 is open"
+  failing_conditions: [1, 2, 3, 5]
+  reason: "three season dates are unread, and the even_square_center_4 profile is not specified"
 next_clusters: ["GAP-003", "GAP-002"]
